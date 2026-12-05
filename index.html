@@ -22,9 +22,7 @@
             --indigo-600: #4f46e5;
             --indigo-100: #e0e7ff;
             --indigo-50: #eef2ff;
-            --rose-700: #be123c;
             --rose-600: #e11d48;
-            --rose-100: #ffe4e6;
             --rose-50: #fff1f2;
             --slate-900: #0f172a;
             --slate-800: #1e293b;
@@ -36,13 +34,11 @@
             --stone-100: #f5f5f4;
             --stone-50: #fafaf9;
         }
-
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
-
         body {
             font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
             background-color: #faf8f5;
@@ -52,29 +48,23 @@
             display: flex;
             flex-direction: column;
         }
-
         .font-quran {
             font-family: "Amiri", "Traditional Arabic", "Scheherazade New", Georgia, serif;
         }
-
         button, input, select, textarea {
             font-family: inherit;
         }
-
         button {
             cursor: pointer;
             border: none;
             background: none;
         }
-
         button:active {
             transform: scale(0.98);
         }
-
         .hidden {
             display: none !important;
         }
-
         /* Header */
         .app-header {
             background: linear-gradient(to left, var(--emerald-950), var(--emerald-900));
@@ -85,13 +75,11 @@
             z-index: 30;
             box-shadow: 0 4px 12px rgba(0,0,0,0.12);
         }
-
         .container {
             max-width: 1240px;
             margin: 0 auto;
             padding: 0 16px;
         }
-
         .header-inner {
             padding: 14px 0;
             display: flex;
@@ -100,13 +88,11 @@
             justify-content: space-between;
             gap: 14px;
         }
-
         .brand-box {
             display: flex;
             align-items: center;
             gap: 12px;
         }
-
         .logo-circle {
             width: 58px;
             height: 58px;
@@ -116,13 +102,11 @@
             overflow: hidden;
             flex-shrink: 0;
         }
-
         .logo-circle img {
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
-
         .brand-title {
             font-size: 1.35rem;
             font-weight: 800;
@@ -131,16 +115,14 @@
             align-items: center;
             gap: 8px;
         }
-
         .badge-halaqa {
-            font-size: 0.78rem;
+            font-size: 0.75rem;
             background: rgba(251, 191, 36, 0.2);
             color: #fde68a;
             border: 1px solid rgba(251, 191, 36, 0.35);
             padding: 2px 10px;
             border-radius: 999px;
         }
-
         .sync-badge {
             font-size: 0.75rem;
             font-weight: 700;
@@ -153,28 +135,27 @@
             color: #fde68a;
             border: 1px solid rgba(251, 191, 36, 0.45);
         }
-
         .sync-badge.online {
             color: #6ee7b7;
             border-color: rgba(52, 211, 153, 0.5);
         }
-
         .sync-badge.error {
             color: #fecdd3;
             background: rgba(159, 18, 57, 0.5);
             border-color: rgba(251, 113, 133, 0.6);
         }
-
         .sync-dot {
             width: 8px;
             height: 8px;
             border-radius: 50%;
             background: var(--amber-400);
         }
-
-        .sync-badge.online .sync-dot { background: #34d399; }
-        .sync-badge.error .sync-dot { background: #fb7185; }
-
+        .sync-badge.online .sync-dot {
+            background: #34d399;
+        }
+        .sync-badge.error .sync-dot {
+            background: #fb7185;
+        }
         .brand-sub {
             font-size: 0.82rem;
             color: #a7f3d0;
@@ -184,23 +165,24 @@
             align-items: center;
             gap: 8px;
         }
-
         .mode-pill {
             font-size: 0.75rem;
             padding: 2px 10px;
             border-radius: 6px;
             font-weight: 700;
+            background: rgba(255,255,255,0.12);
+            color: #fde68a;
+        }
+        .mode-pill.active-teacher {
             background: var(--amber-400);
             color: var(--emerald-950);
         }
-
         .header-actions {
             display: flex;
             flex-wrap: wrap;
             align-items: center;
             gap: 8px;
         }
-
         .nav-group {
             display: flex;
             background: rgba(2, 44, 34, 0.7);
@@ -208,7 +190,6 @@
             border-radius: 14px;
             border: 1px solid rgba(255,255,255,0.12);
         }
-
         .nav-tab {
             padding: 8px 14px;
             border-radius: 10px;
@@ -216,12 +197,10 @@
             font-weight: 700;
             color: #d1fae5;
         }
-
         .nav-tab.active {
             background: #fff;
             color: var(--emerald-950);
         }
-
         /* Buttons */
         .btn {
             padding: 9px 14px;
@@ -233,12 +212,10 @@
             justify-content: center;
             gap: 6px;
         }
-
         .btn:disabled {
             opacity: 0.6;
             cursor: not-allowed;
         }
-
         .btn-amber { background: var(--amber-400); color: var(--emerald-950); }
         .btn-amber:hover { background: #f59e0b; }
         .btn-emerald { background: var(--emerald-700); color: #fff; }
@@ -246,13 +223,10 @@
         .btn-indigo { background: var(--indigo-600); color: #fff; }
         .btn-indigo:hover { background: var(--indigo-700); }
         .btn-rose { background: var(--rose-600); color: #fff; }
-        .btn-rose:hover { background: var(--rose-700); }
         .btn-light { background: var(--stone-100); color: var(--slate-700); border: 1px solid var(--stone-200); }
         .btn-light:hover { background: var(--stone-200); }
         .btn-ghost-white { background: rgba(255,255,255,0.12); color: #fff; }
-        .btn-ghost-white:hover { background: rgba(255,255,255,0.2); }
         .btn-ghost-rose { background: rgba(225, 29, 72, 0.25); color: #fecdd3; border: 1px solid rgba(251, 113, 133, 0.4); }
-
         /* Quick Bar */
         .quick-bar {
             padding: 10px 0 12px;
@@ -262,7 +236,6 @@
             gap: 8px;
             overflow-x: auto;
         }
-
         .student-chip {
             padding: 6px 12px;
             border-radius: 10px;
@@ -275,19 +248,31 @@
             align-items: center;
             gap: 6px;
         }
-
         .student-chip.active {
             background: var(--amber-400);
             color: var(--emerald-950);
         }
-
         .chip-count {
             font-size: 0.72rem;
             padding: 1px 6px;
             border-radius: 6px;
             background: rgba(0,0,0,0.18);
         }
-
+        /* View-only banner */
+        .view-banner {
+            background: var(--amber-50);
+            border-bottom: 1px solid #fde68a;
+            padding: 10px 0;
+            font-size: 0.85rem;
+            color: #78350f;
+        }
+        .view-banner-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
         /* Cloud Error Alert */
         .cloud-alert {
             background: var(--rose-50);
@@ -303,13 +288,11 @@
             justify-content: space-between;
             gap: 10px;
         }
-
         /* Main & Cards */
         main {
             flex: 1;
-            padding: 24px 0 44px;
+            padding: 20px 0 40px;
         }
-
         .card {
             background: #fff;
             border-radius: 20px;
@@ -318,72 +301,6 @@
             box-shadow: 0 1px 3px rgba(0,0,0,0.04);
             margin-bottom: 18px;
         }
-
-        /* Groups Hub Screen */
-        .groups-hero {
-            background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
-            color: #fff;
-            border-radius: 22px;
-            padding: 24px;
-            margin-bottom: 22px;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-            border: 1px solid rgba(251, 191, 36, 0.35);
-        }
-
-        .groups-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-            gap: 16px;
-        }
-
-        .group-card {
-            background: #fff;
-            border: 2px solid var(--stone-200);
-            border-radius: 20px;
-            padding: 22px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 16px;
-            transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
-            cursor: pointer;
-        }
-
-        .group-card:hover {
-            border-color: var(--emerald-600);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 24px rgba(6, 78, 59, 0.09);
-        }
-
-        .group-icon {
-            width: 52px;
-            height: 52px;
-            border-radius: 16px;
-            background: var(--emerald-50);
-            border: 1px solid #a7f3d0;
-            color: var(--emerald-800);
-            font-size: 1.5rem;
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .lock-pill {
-            font-size: 0.75rem;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 999px;
-            background: var(--amber-50);
-            color: #92400e;
-            border: 1px solid #fde68a;
-        }
-
-        /* Profile & Stats */
         .profile-row {
             display: flex;
             flex-wrap: wrap;
@@ -391,13 +308,11 @@
             justify-content: space-between;
             gap: 18px;
         }
-
         .profile-info {
             display: flex;
             align-items: center;
             gap: 14px;
         }
-
         .avatar-box {
             width: 60px;
             height: 60px;
@@ -411,7 +326,6 @@
             justify-content: center;
             flex-shrink: 0;
         }
-
         .stats-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
@@ -419,26 +333,87 @@
             flex: 1;
             min-width: 280px;
         }
-
         .stat-box {
             padding: 10px;
             border-radius: 14px;
             text-align: center;
             border: 1px solid var(--stone-200);
         }
-
         .stat-emerald { background: var(--emerald-50); border-color: #a7f3d0; color: var(--emerald-900); }
         .stat-amber { background: var(--amber-50); border-color: #fde68a; color: #78350f; }
         .stat-sky { background: #f0f9ff; border-color: #bae6fd; color: #0c4a6e; }
         .stat-indigo { background: var(--indigo-50); border-color: #c7d2fe; color: #312e81; }
         .stat-stone { background: var(--stone-100); color: var(--slate-800); }
-
         .stat-val {
             font-size: 1.45rem;
             font-weight: 800;
             margin: 2px 0;
         }
-
+        /* ورقة الملاحظات */
+        .notes-sheet-card {
+            background: #fffdf7;
+            border: 1px solid #fde68a;
+            border-right: 5px solid var(--amber-500);
+        }
+        .notes-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .notes-form-box {
+            background: #fff;
+            border: 1px solid var(--stone-200);
+            border-radius: 14px;
+            padding: 12px;
+            margin-bottom: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .notes-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 280px;
+            overflow-y: auto;
+        }
+        .note-item {
+            background: #fff;
+            border: 1px solid var(--stone-200);
+            border-right: 3px solid var(--emerald-600);
+            border-radius: 12px;
+            padding: 10px 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        .note-text {
+            font-size: 0.9rem;
+            color: var(--slate-800);
+            white-space: pre-wrap;
+            word-break: break-word;
+            line-height: 1.55;
+        }
+        .note-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+        .note-date-badge {
+            font-size: 0.75rem;
+            font-weight: 700;
+            background: var(--amber-50);
+            color: #78350f;
+            border: 1px solid #fde68a;
+            padding: 3px 9px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
         /* Filter bar */
         .filter-bar {
             display: flex;
@@ -447,7 +422,6 @@
             justify-content: space-between;
             gap: 12px;
         }
-
         .input-field {
             padding: 10px 14px;
             border-radius: 12px;
@@ -456,18 +430,15 @@
             background: var(--stone-50);
             color: var(--slate-800);
         }
-
         .input-field:focus {
             outline: 2px solid var(--emerald-600);
             background: #fff;
         }
-
         .filter-buttons {
             display: flex;
             flex-wrap: wrap;
             gap: 6px;
         }
-
         .filter-btn {
             padding: 7px 12px;
             border-radius: 10px;
@@ -477,20 +448,17 @@
             color: var(--slate-700);
             border: 1px solid var(--stone-200);
         }
-
         .filter-btn.active {
             background: var(--emerald-800);
             color: #fff;
             border-color: var(--emerald-800);
         }
-
         /* Surahs Grid */
         .surahs-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
             gap: 12px;
         }
-
         .surah-card {
             background: #fff;
             border: 1px solid var(--stone-200);
@@ -502,28 +470,23 @@
             justify-content: space-between;
             gap: 10px;
         }
-
         .surah-card:hover {
             border-color: var(--emerald-600);
         }
-
         .surah-card.completed {
             background: var(--emerald-50);
             border-color: #34d399;
         }
-
         .surah-card.in-progress {
             background: var(--amber-50);
             border-color: #fbbf24;
         }
-
         .surah-top {
             display: flex;
             align-items: flex-start;
             justify-content: space-between;
             gap: 8px;
         }
-
         .surah-num {
             width: 32px;
             height: 32px;
@@ -536,10 +499,8 @@
             justify-content: center;
             flex-shrink: 0;
         }
-
         .completed .surah-num { background: var(--emerald-600); color: #fff; }
         .in-progress .surah-num { background: var(--amber-500); color: #fff; }
-
         .badge {
             font-size: 0.72rem;
             font-weight: 700;
@@ -548,11 +509,9 @@
             background: var(--stone-100);
             color: var(--slate-600);
         }
-
         .badge-emerald { background: var(--emerald-600); color: #fff; }
         .badge-amber { background: var(--amber-500); color: #fff; }
         .badge-indigo { background: var(--indigo-100); color: var(--indigo-700); }
-
         .progress-track {
             width: 100%;
             height: 6px;
@@ -561,14 +520,11 @@
             overflow: hidden;
             margin-top: 5px;
         }
-
         .progress-fill {
             height: 100%;
             background: var(--emerald-600);
         }
-
         .in-progress .progress-fill { background: var(--amber-500); }
-
         /* Modals */
         .modal-backdrop {
             position: fixed;
@@ -580,7 +536,6 @@
             justify-content: center;
             padding: 14px;
         }
-
         .modal-box {
             background: #fff;
             border-radius: 22px;
@@ -592,10 +547,8 @@
             overflow: hidden;
             box-shadow: 0 20px 40px rgba(0,0,0,0.25);
         }
-
-        .modal-box.sm { max-width: 440px; }
+        .modal-box.sm { max-width: 420px; }
         .modal-box.lg { max-width: 880px; }
-
         .modal-header {
             background: var(--emerald-900);
             color: #fff;
@@ -604,17 +557,11 @@
             align-items: center;
             justify-content: space-between;
         }
-
-        .modal-header.danger {
-            background: var(--rose-700);
-        }
-
         .modal-body {
             padding: 20px;
             overflow-y: auto;
             flex: 1;
         }
-
         .modal-footer {
             padding: 14px 20px;
             background: var(--stone-50);
@@ -624,7 +571,6 @@
             justify-content: flex-end;
             gap: 10px;
         }
-
         .ayahs-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
@@ -636,7 +582,6 @@
             border: 1px solid var(--stone-200);
             border-radius: 14px;
         }
-
         .ayah-btn {
             height: 36px;
             border-radius: 8px;
@@ -646,13 +591,11 @@
             border: 1px solid var(--stone-300);
             color: var(--slate-700);
         }
-
         .ayah-btn.selected {
             background: var(--emerald-600);
             color: #fff;
             border-color: var(--emerald-700);
         }
-
         /* Toast */
         .toast {
             position: fixed;
@@ -667,7 +610,6 @@
             z-index: 90;
             box-shadow: 0 8px 20px rgba(0,0,0,0.2);
         }
-
         /* Tables */
         table {
             width: 100%;
@@ -683,7 +625,6 @@
             background: var(--emerald-900);
             color: #fff;
         }
-
         .all-students-layout {
             display: grid;
             grid-template-columns: 1fr;
@@ -694,7 +635,6 @@
                 grid-template-columns: 340px 1fr;
             }
         }
-
         /* Print Styles */
         @media print {
             @page {
@@ -744,7 +684,6 @@
     </style>
 </head>
 <body>
-
     <header class="app-header">
         <div class="container">
             <div class="header-inner">
@@ -758,47 +697,40 @@
                             <span id="halaqaTitleBadge" class="badge-halaqa">نباتاً حسناً - مسجد ابن تيمية</span>
                             <button type="button" id="syncStatusBtn" class="sync-badge" title="اضغط لتحديث المزامنة من السحابة">
                                 <span class="sync-dot"></span>
-                                <span id="syncStatusText">جاري الاتصال بـ Firebase...</span>
+                                <span id="syncStatusText">جاري جلب البيانات من Firebase...</span>
                             </button>
                         </div>
                         <div class="brand-sub">
                             <span>مزامنة سحابية مباشرة عبر Firebase</span>
-                            <span id="activeGroupPill" class="mode-pill hidden">المجموعة الحالية</span>
+                            <span id="modeIndicatorText" class="mode-pill">وضع العرض فقط</span>
                         </div>
                     </div>
                 </div>
-
-                <!-- أزرار الشاشة الرئيسية (المجموعات) -->
-                <div id="groupsHeaderActions" class="header-actions">
-                    <button type="button" id="btnRefreshGroups" class="btn btn-ghost-white">تحديث المجموعات ↻</button>
-                    <button type="button" id="btnOpenManageGroups" class="btn btn-amber">+ إضافة / إدارة المجموعات</button>
-                </div>
-
-                <!-- أزرار داخل المجموعة بعد فتحها بالرقم السري -->
-                <div id="insideGroupHeaderActions" class="header-actions hidden">
+                <div class="header-actions">
                     <div class="nav-group">
                         <button type="button" id="navBtn-student" class="nav-tab active">سجل الطالبة</button>
-                        <button type="button" id="navBtn-all-students" class="nav-tab">طالبات المجموعة</button>
+                        <button type="button" id="navBtn-all-students" class="nav-tab">جميع الطالبات</button>
                     </div>
-
-                    <button type="button" id="btnManualSync" class="btn btn-ghost-white">مزامنة ↻</button>
-                    <button type="button" id="btnNewStudentTop" class="btn btn-amber">+ طالبة جديدة</button>
-                    <button type="button" id="btnExportBackup" class="btn btn-ghost-white">تصدير</button>
-                    <button type="button" id="btnImportBackup" class="btn btn-ghost-white">استيراد</button>
+                    <button type="button" id="btnManualSync" class="btn btn-ghost-white">مزامنة الآن ↻</button>
+                    <button type="button" id="btnNewStudentTop" class="btn btn-amber teacher-only-control hidden">+ طالبة جديدة</button>
+                    <button type="button" id="btnExportBackup" class="btn btn-ghost-white teacher-only-control hidden">تصدير</button>
+                    <button type="button" id="btnImportBackup" class="btn btn-ghost-white teacher-only-control hidden">استيراد</button>
                     <input type="file" id="backupFileInput" accept=".json,application/json" class="hidden">
-
-                    <button type="button" id="groupSettingsBtn" class="btn btn-ghost-white">إعدادات المجموعة</button>
-                    <button type="button" id="btnExitGroup" class="btn btn-ghost-rose">العودة للمجموعات ↩</button>
+                    <button type="button" id="teacherLoginBtn" class="btn btn-amber">دخول وضع المعلم</button>
+                    <button type="button" id="teacherSettingsBtn" class="btn btn-ghost-white teacher-only-control hidden">الكود والإعدادات</button>
+                    <button type="button" id="teacherLogoutBtn" class="btn btn-ghost-rose teacher-only-control hidden">خروج المعلم</button>
                 </div>
             </div>
-
-            <!-- شريط الطالبات السريع (يظهر فقط بعد فتح المجموعة) -->
-            <div id="studentsQuickBar" class="quick-bar hidden"></div>
+            <div id="studentsQuickBar" class="quick-bar"></div>
         </div>
     </header>
-
+    <div id="viewOnlyBanner" class="view-banner">
+        <div class="container view-banner-inner">
+            <span>أنت الآن في <strong>وضع العرض فقط</strong>. لتسجيل التسميع أو إضافة طالبات اضغط على زر التفعيل وأدخل الكود السري.</span>
+            <button type="button" id="bannerLoginBtn" class="btn btn-emerald" style="padding: 5px 12px; font-size: 0.8rem;">تفعيل وضع المعلم الآن</button>
+        </div>
+    </div>
     <div id="toastBanner" class="toast hidden"></div>
-
     <main class="container">
         <div id="cloudErrorBanner" class="cloud-alert hidden">
             <div>
@@ -807,32 +739,13 @@
             </div>
             <button type="button" id="retryCloudBtn" class="btn btn-rose" style="padding: 5px 12px; font-size: 0.8rem;">إعادة المحاولة</button>
         </div>
-
-        <!-- ========================================================= -->
-        <!-- الواجهة الرئيسية: المجموعات الأساسية (قبل إدخال الرقم السري) -->
-        <!-- ========================================================= -->
-        <div id="view-groups-hub">
-            <div class="groups-hero">
-                <div>
-                    <h1 style="font-size: 1.55rem; font-weight: 800; margin-bottom: 6px;">المجموعات الأساسية — نباتاً حسناً</h1>
-                    <p style="font-size: 0.9rem; color: #d1fae5;">اختر المجموعة المطلوبة وأدخل الرقم السري الخاص بها لعرض سجل الطالبات وتحديث الحفظ.</p>
-                </div>
-                <button type="button" id="btnHeroAddGroup" class="btn btn-amber" style="padding: 11px 18px;">+ إضافة مجموعة جديدة</button>
-            </div>
-
-            <div id="groupsGridContainer" class="groups-grid"></div>
-        </div>
-
-        <!-- ========================================================= -->
-        <!-- واجهة داخل المجموعة: تبويب 1 - سجل الطالبة -->
-        <!-- ========================================================= -->
-        <div id="view-student" class="hidden">
+        <!-- تبويب 1: سجل الطالبة -->
+        <div id="view-student">
             <div id="emptyStateContainer" class="card" style="text-align: center; padding: 40px 20px;">
-                <h2 id="emptyStateTitle" style="margin-bottom: 8px;">لا توجد طالبات مسجلات في هذه المجموعة بعد</h2>
-                <p id="emptyStateDesc" style="color: var(--slate-500); margin-bottom: 18px;">اضغط على الزر أدناه لإضافة أول طالبة في هذه المجموعة وحفظها في السحابة.</p>
-                <button type="button" id="btnAddFirstStudent" class="btn btn-emerald">+ إضافة أول طالبة في المجموعة</button>
+                <h2 id="emptyStateTitle" style="margin-bottom: 8px;">جاري تحميل بيانات الطالبات من السحابة...</h2>
+                <p id="emptyStateDesc" style="color: var(--slate-500); margin-bottom: 18px;">يرجى الانتظار لحظة حتى يكتمل جلب البيانات من Firebase.</p>
+                <button type="button" id="btnAddFirstStudent" class="btn btn-emerald teacher-only-control hidden">+ إضافة أول طالبة في السحابة</button>
             </div>
-
             <div id="studentDashboard" class="hidden">
                 <section class="card">
                     <div class="profile-row">
@@ -840,16 +753,16 @@
                             <div id="studentAvatar" class="avatar-box">ط</div>
                             <div>
                                 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 4px;">
-                                    <span id="studentGroupBadge" class="badge" style="background: var(--emerald-100); color: var(--emerald-900);">المجموعة</span>
-                                    <button type="button" id="btnEditStudent" class="btn btn-light" style="padding: 3px 10px; font-size: 0.78rem;">تعديل الاسم</button>
+                                    <span class="badge" style="background: var(--emerald-100); color: var(--emerald-900);">ملف الطالبة (سحابي)</span>
+                                    <button type="button" id="btnEditStudent" class="btn btn-light teacher-only-control hidden" style="padding: 3px 10px; font-size: 0.78rem;">تعديل الاسم</button>
                                     <button type="button" id="btnOpenReportMain" class="btn btn-amber" style="padding: 3px 10px; font-size: 0.78rem;">حفظ تقرير PDF</button>
-                                    <button type="button" id="btnDeleteStudent" class="btn btn-ghost-rose" style="padding: 3px 10px; font-size: 0.78rem; color: var(--rose-600); background: var(--rose-50);">حذف الطالبة</button>
+                                    <button type="button" id="btnScrollToNotes" class="btn btn-light" style="padding: 3px 10px; font-size: 0.78rem; background: var(--amber-50); border-color: #fde68a; color: #78350f;">ورقة الملاحظات (<span id="notesCountBadgeTop">0</span>)</button>
+                                    <button type="button" id="btnDeleteStudent" class="btn btn-ghost-rose teacher-only-control hidden" style="padding: 3px 10px; font-size: 0.78rem; color: var(--rose-600); background: var(--rose-50);">حذف الطالبة</button>
                                 </div>
                                 <h2 id="displayStudentName" style="font-size: 1.5rem; font-weight: 800;">اسم الطالبة</h2>
                                 <p id="studentSubtitleHint" style="font-size: 0.82rem; color: var(--slate-500);">جميع التغييرات تُحفظ وتُزامن مباشرة عبر Firebase</p>
                             </div>
                         </div>
-
                         <div class="stats-grid">
                             <div class="stat-box stat-emerald">
                                 <div style="font-size: 0.75rem; font-weight: 700;">تم الحفظ</div>
@@ -882,6 +795,32 @@
                     </div>
                 </section>
 
+                <!-- ورقة ملاحظات الطالبة -->
+                <section id="studentNotesSection" class="card notes-sheet-card">
+                    <div class="notes-header">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <h3 style="font-size: 1.1rem; font-weight: 800; color: #78350f;">📝 ورقة ملاحظات الطالبة</h3>
+                            <span id="notesSheetCountBadge" class="badge" style="background: var(--amber-100); color: #78350f;">0 ملاحظة</span>
+                        </div>
+                        <button type="button" id="btnToggleNotesBody" class="btn btn-light" style="padding: 4px 10px; font-size: 0.78rem;">طي / توسيع</button>
+                    </div>
+                    <div id="studentNotesBody">
+                        <!-- نموذج إضافة ملاحظة (يظهر للمعلم فقط) -->
+                        <form id="studentNoteForm" class="notes-form-box teacher-only-control hidden">
+                            <textarea id="studentNoteTextInput" rows="2" required placeholder="اكتب ملاحظة حول مستوى الطالبة، التزامها، التجويد، أو توصية لولي الأمر..." class="input-field" style="width: 100%; resize: vertical;"></textarea>
+                            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+                                <div style="display: flex; align-items: center; gap: 8px;">
+                                    <label for="studentNoteDateInput" style="font-size: 0.8rem; font-weight: 700; color: var(--slate-700);">تاريخ الملاحظة:</label>
+                                    <input type="datetime-local" id="studentNoteDateInput" dir="ltr" required class="input-field" style="padding: 6px 10px; font-size: 0.82rem;">
+                                </div>
+                                <button type="submit" class="btn btn-emerald" style="padding: 7px 14px; font-size: 0.82rem;">+ إضافة الملاحظة وحفظها</button>
+                            </div>
+                        </form>
+                        <!-- قائمة الملاحظات المسجلة -->
+                        <div id="studentNotesList" class="notes-list"></div>
+                    </div>
+                </section>
+
                 <section class="card filter-bar">
                     <input type="text" id="surahSearchInput" class="input-field" style="flex: 1; min-width: 220px;" placeholder="ابحث باسم السورة أو رقمها (مثال: البقرة، 36)...">
                     <div class="filter-buttons" id="filterButtonsGroup">
@@ -893,136 +832,69 @@
                         <button type="button" data-filter="not-started" class="filter-btn">لم يبدأ</button>
                     </div>
                 </section>
-
                 <section id="surahsGrid" class="surahs-grid"></section>
             </div>
         </div>
-
-        <!-- ========================================================= -->
-        <!-- واجهة داخل المجموعة: تبويب 2 - طالبات المجموعة -->
-        <!-- ========================================================= -->
+        <!-- تبويب 2: جميع الطالبات -->
         <div id="view-all-students" class="hidden">
             <section class="card filter-bar">
                 <div>
-                    <h2 id="allStudentsGroupHeading" style="font-size: 1.3rem; font-weight: 800;">سجل طالبات المجموعة</h2>
+                    <h2 style="font-size: 1.3rem; font-weight: 800;">سجل جميع الطالبات</h2>
                     <p style="font-size: 0.82rem; color: var(--slate-500);">اختر أي طالبة لعرض سورها المحفوظة وتقاريرها</p>
                 </div>
                 <input type="text" id="allStudentsSearchInput" class="input-field" style="min-width: 240px;" placeholder="ابحث باسم الطالبة...">
             </section>
-
             <div class="all-students-layout">
                 <div id="allStudentsListContainer" style="display: flex; flex-direction: column; gap: 10px;"></div>
                 <div id="selectedStudentSummaryPanel" class="card" style="margin-bottom: 0;"></div>
             </div>
         </div>
     </main>
-
-    <!-- نافذة إدخال الرقم السري للمجموعة -->
-    <div id="groupPinModal" class="modal-backdrop hidden">
+    <!-- نافذة دخول المعلم -->
+    <div id="teacherLoginModal" class="modal-backdrop hidden">
         <div class="modal-box sm">
             <div class="modal-header">
-                <strong id="groupPinModalTitle">الدخول إلى المجموعة</strong>
-                <button type="button" id="closeGroupPinModalBtn" style="color: #fff; font-size: 1.2rem;">✕</button>
+                <strong>دخول وضع المعلم</strong>
+                <button type="button" id="closeLoginModalBtn" style="color: #fff; font-size: 1.2rem;">✕</button>
             </div>
-            <form id="groupPinForm" class="modal-body" style="display: flex; flex-direction: column; gap: 12px;">
-                <p id="groupPinModalDesc" style="font-size: 0.88rem; color: var(--slate-700);"></p>
-                <input type="password" id="groupPinInput" inputmode="numeric" autocomplete="off" required placeholder="أدخل الرقم السري للمجموعة" class="input-field" style="text-align: center; font-size: 1.2rem; font-weight: 800; letter-spacing: 3px;">
-                <p id="groupPinError" class="hidden" style="color: var(--rose-600); font-size: 0.82rem; font-weight: 700; text-align: center;">الرقم السري غير صحيح لهذه المجموعة</p>
+            <form id="teacherLoginForm" class="modal-body" style="display: flex; flex-direction: column; gap: 12px;">
+                <label style="font-size: 0.85rem; font-weight: 700;">أدخل الكود السري للمعلم:</label>
+                <input type="password" id="teacherPinInput" inputmode="numeric" autocomplete="off" required placeholder="أدخل الكود السري" class="input-field" style="text-align: center; font-size: 1.2rem; font-weight: 800; letter-spacing: 3px;">
+                <p id="teacherLoginError" class="hidden" style="color: var(--rose-600); font-size: 0.82rem; font-weight: 700; text-align: center;">الكود غير صحيح</p>
                 <div style="display: flex; gap: 8px; margin-top: 6px;">
-                    <button type="submit" class="btn btn-emerald" style="flex: 1;">دخول المجموعة</button>
-                    <button type="button" id="cancelGroupPinModalBtn" class="btn btn-light">إلغاء</button>
+                    <button type="submit" class="btn btn-emerald" style="flex: 1;">دخول</button>
+                    <button type="button" id="cancelLoginModalBtn" class="btn btn-light">إلغاء</button>
                 </div>
             </form>
         </div>
     </div>
-
-    <!-- نافذة إضافة / إدارة المجموعات (محمية بكود الإدارة العام) -->
-    <div id="manageGroupsModal" class="modal-backdrop hidden">
-        <div class="modal-box">
-            <div class="modal-header">
-                <strong>إدارة المجموعات الأساسية</strong>
-                <button type="button" id="closeManageGroupsBtn" style="color: #fff; font-size: 1.2rem;">✕</button>
-            </div>
-            <div class="modal-body" style="display: flex; flex-direction: column; gap: 16px;">
-                <!-- خطوة التحقق من كود الإدارة -->
-                <div id="masterAuthSection" style="display: flex; flex-direction: column; gap: 10px; background: var(--amber-50); padding: 16px; border-radius: 14px; border: 1px solid #fde68a;">
-                    <strong style="font-size: 0.9rem; color: #78350f;">أدخل كود الإدارة العام لإضافة أو حذف المجموعات:</strong>
-                    <div style="display: flex; gap: 8px;">
-                        <input type="password" id="masterPinVerifyInput" inputmode="numeric" placeholder="كود الإدارة العام" class="input-field" style="flex: 1; text-align: center; font-weight: 800; letter-spacing: 2px;">
-                        <button type="button" id="btnVerifyMasterPin" class="btn btn-emerald">تحقق</button>
-                    </div>
-                    <p id="masterPinError" class="hidden" style="color: var(--rose-600); font-size: 0.8rem; font-weight: 700;">كود الإدارة غير صحيح</p>
-                </div>
-
-                <!-- لوحة إضافة وإدارة المجموعات بعد التحقق -->
-                <div id="masterGroupsPanel" class="hidden" style="display: flex; flex-direction: column; gap: 16px;">
-                    <form id="createGroupForm" style="background: var(--emerald-50); padding: 14px; border-radius: 14px; border: 1px solid #a7f3d0; display: flex; flex-direction: column; gap: 10px;">
-                        <strong style="font-size: 0.92rem; color: var(--emerald-900);">+ إنشاء مجموعة جديدة:</strong>
-                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px;">
-                            <div>
-                                <label style="display: block; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;">اسم المجموعة:</label>
-                                <input type="text" id="newGroupNameInput" required placeholder="مثال: مجموعة البراعم" class="input-field" style="width: 100%;">
-                            </div>
-                            <div>
-                                <label style="display: block; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;">الرقم السري الخاص بالمجموعة:</label>
-                                <input type="text" id="newGroupPinInput" required placeholder="مثال: 2025" class="input-field" style="width: 100%; text-align: center; font-weight: 800;">
-                            </div>
-                        </div>
-                        <div>
-                            <label style="display: block; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;">وصف مختصر (اختياري):</label>
-                            <input type="text" id="newGroupDescInput" placeholder="مثال: حلقة المرحلة الابتدائية" class="input-field" style="width: 100%;">
-                        </div>
-                        <button type="submit" class="btn btn-emerald">حفظ المجموعة في السحابة</button>
-                    </form>
-
-                    <div>
-                        <strong style="display: block; font-size: 0.9rem; margin-bottom: 8px;">المجموعات الحالية:</strong>
-                        <div id="manageGroupsList" style="display: flex; flex-direction: column; gap: 8px;"></div>
-                    </div>
-
-                    <div style="background: var(--stone-50); padding: 12px; border-radius: 12px; border: 1px solid var(--stone-200); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;">
-                        <span style="font-size: 0.8rem; font-weight: 700;">تغيير كود الإدارة العام:</span>
-                        <div style="display: flex; gap: 6px;">
-                            <input type="password" id="newMasterPinInput" placeholder="الكود العام الجديد" class="input-field" style="padding: 6px 10px; width: 150px;">
-                            <button type="button" id="btnSaveMasterPin" class="btn btn-light" style="padding: 6px 12px;">تحديث</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <button type="button" id="doneManageGroupsBtn" class="btn btn-light">إغلاق</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- نافذة إعدادات المجموعة الحالية (بعد الدخول إليها) -->
-    <div id="groupSettingsModal" class="modal-backdrop hidden">
+    <!-- نافذة إعدادات المعلم -->
+    <div id="teacherSettingsModal" class="modal-backdrop hidden">
         <div class="modal-box sm">
             <div class="modal-header">
-                <strong>إعدادات المجموعة الحالية</strong>
-                <button type="button" id="closeGroupSettingsBtn" style="color: #fff; font-size: 1.2rem;">✕</button>
+                <strong>إعدادات المجموعة والمزامنة</strong>
+                <button type="button" id="closeSettingsModalBtn" style="color: #fff; font-size: 1.2rem;">✕</button>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 12px;">
                 <div>
                     <label style="display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 4px;">اسم المجموعة:</label>
-                    <input type="text" id="editGroupNameInput" class="input-field" style="width: 100%;">
+                    <input type="text" id="settingHalaqaNameInput" class="input-field" style="width: 100%;">
                 </div>
                 <div>
-                    <label style="display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 4px;">وصف المجموعة:</label>
-                    <input type="text" id="editGroupDescInput" class="input-field" style="width: 100%;">
+                    <label style="display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 4px;">كود المعلم السري الجديد:</label>
+                    <input type="password" id="settingNewPinInput" autocomplete="off" placeholder="اكتب الكود الجديد" class="input-field" style="width: 100%; text-align: center; font-weight: 800;">
                 </div>
                 <div>
-                    <label style="display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 4px;">الرقم السري الخاص بهذه المجموعة:</label>
-                    <input type="text" id="editGroupPinInput" class="input-field" style="width: 100%; text-align: center; font-weight: 800;">
+                    <label style="display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 4px;">مسار المجموعة في Firebase (Room ID):</label>
+                    <input type="text" id="settingRoomIdInput" dir="ltr" class="input-field" style="width: 100%;">
                 </div>
             </div>
             <div class="modal-footer">
-                <button type="button" id="cancelGroupSettingsBtn" class="btn btn-light">إلغاء</button>
-                <button type="button" id="saveGroupSettingsBtn" class="btn btn-emerald">حفظ التعديلات</button>
+                <button type="button" id="cancelSettingsBtn" class="btn btn-light">إلغاء</button>
+                <button type="button" id="saveSettingsBtn" class="btn btn-emerald">حفظ في السحابة</button>
             </div>
         </div>
     </div>
-
     <!-- نافذة إضافة / تعديل طالبة -->
     <div id="studentFormModal" class="modal-backdrop hidden">
         <div class="modal-box sm">
@@ -1041,25 +913,6 @@
             </form>
         </div>
     </div>
-
-    <!-- نافذة تأكيد حذف طالبة (على مرحلتين) -->
-    <div id="deleteConfirmModal" class="modal-backdrop hidden">
-        <div class="modal-box sm">
-            <div class="modal-header danger">
-                <strong id="deleteModalTitle">تأكيد حذف الطالبة (1 من 2)</strong>
-                <button type="button" id="closeDeleteModalBtn" style="color: #fff; font-size: 1.2rem;">✕</button>
-            </div>
-            <div class="modal-body" style="display: flex; flex-direction: column; gap: 12px;">
-                <p id="deleteModalMessage" style="font-size: 0.95rem; font-weight: 700; color: var(--slate-800);"></p>
-                <p id="deleteModalSubWarning" style="font-size: 0.82rem; color: var(--slate-600); background: var(--rose-50); border: 1px solid #fecdd3; padding: 10px; border-radius: 10px;"></p>
-            </div>
-            <div class="modal-footer">
-                <button type="button" id="cancelDeleteModalBtn" class="btn btn-light">إلغاء</button>
-                <button type="button" id="confirmDeleteStepBtn" class="btn btn-rose">نعم، متابعة</button>
-            </div>
-        </div>
-    </div>
-
     <!-- نافذة تفاصيل السورة -->
     <div id="surahDetailModal" class="modal-backdrop hidden">
         <div class="modal-box">
@@ -1072,20 +925,17 @@
                 </div>
                 <button type="button" id="closeSurahModalBtn" style="color: #fff; font-size: 1.3rem;">✕</button>
             </div>
-
             <div id="modalTabsBar" style="display: flex; gap: 6px; padding: 10px 20px 0; background: var(--stone-50); border-bottom: 1px solid var(--stone-200);">
                 <button type="button" id="modalTabBtn-recite" class="btn btn-emerald" style="border-bottom-left-radius: 0; border-bottom-right-radius: 0;">1. التسميع الجديد</button>
                 <button type="button" id="modalTabBtn-review" class="btn btn-light" style="border-bottom-left-radius: 0; border-bottom-right-radius: 0;">2. المراجعة</button>
             </div>
-
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 14px;">
                 <!-- قسم التسميع -->
                 <div id="modalSection-recite" style="display: flex; flex-direction: column; gap: 12px;">
-                    <div style="background: var(--emerald-50); padding: 12px; border-radius: 12px; border: 1px solid #a7f3d0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;">
+                    <div class="teacher-only-control hidden" style="background: var(--emerald-50); padding: 12px; border-radius: 12px; border: 1px solid #a7f3d0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;">
                         <strong style="font-size: 0.85rem;">تاريخ ووقت التسميع:</strong>
                         <input type="datetime-local" id="recitationDateTimeInput" dir="ltr" class="input-field">
                     </div>
-
                     <div style="background: var(--stone-50); padding: 12px; border-radius: 12px; border: 1px solid var(--stone-200);">
                         <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.88rem; margin-bottom: 4px;">
                             <span>ملخص الآيات المسمّعة:</span>
@@ -1093,8 +943,7 @@
                         </div>
                         <p id="modalAyahRangeSummary" style="font-size: 0.82rem; color: var(--slate-600);"></p>
                     </div>
-
-                    <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; background: #fff; padding: 12px; border-radius: 12px; border: 1px solid var(--stone-200);">
+                    <div class="teacher-only-control hidden" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; background: #fff; padding: 12px; border-radius: 12px; border: 1px solid var(--stone-200);">
                         <div style="display: flex; align-items: center; gap: 8px; flex: 1;">
                             <label style="font-size: 0.8rem; font-weight: 700;">من 1 إلى:</label>
                             <input type="number" id="quickCountInput" min="0" max="286" class="input-field" style="width: 75px; text-align: center; font-weight: 800;">
@@ -1105,15 +954,12 @@
                             <button type="button" id="btnClearAllAyahs" class="btn btn-light" style="font-size: 0.8rem;">مسح</button>
                         </div>
                     </div>
-
                     <div id="ayahsNumbersGrid" class="ayahs-grid"></div>
-
                     <div style="display: flex; justify-content: flex-end; gap: 8px;">
                         <button type="button" id="cancelReciteBtn" class="btn btn-light">إغلاق</button>
-                        <button type="button" id="saveReciteBtn" class="btn btn-emerald">حفظ ومزامنة التسميع</button>
+                        <button type="button" id="saveReciteBtn" class="btn btn-emerald teacher-only-control hidden">حفظ ومزامنة التسميع</button>
                     </div>
                 </div>
-
                 <!-- قسم المراجعة -->
                 <div id="modalSection-review" class="hidden" style="display: flex; flex-direction: column; gap: 12px; background: var(--indigo-50); padding: 14px; border-radius: 14px; border: 1px solid #c7d2fe;">
                     <strong style="color: #312e81;">تسجيل جلسة مراجعة جديدة:</strong>
@@ -1139,7 +985,6 @@
                         <button type="button" id="saveReviewBtn" class="btn btn-indigo">تسجيل ومزامنة المراجعة</button>
                     </div>
                 </div>
-
                 <!-- السجل الزمني -->
                 <div style="background: var(--stone-50); padding: 12px; border-radius: 12px; border: 1px solid var(--stone-200);">
                     <div style="font-weight: 800; font-size: 0.85rem; margin-bottom: 8px;">السجل الزمني للتسميع والمراجعة (<span id="modalHistoryCount">0</span>):</div>
@@ -1148,7 +993,6 @@
             </div>
         </div>
     </div>
-
     <!-- نافذة التقرير والطباعة -->
     <div id="reportModal" class="modal-backdrop hidden">
         <div class="modal-box lg">
@@ -1160,6 +1004,7 @@
                 <button type="button" data-report-type="all" class="report-type-btn btn btn-emerald">كل الحفظ</button>
                 <button type="button" data-report-type="completed" class="report-type-btn btn btn-light">المحفوظة بالكامل</button>
                 <button type="button" data-report-type="reviewed" class="report-type-btn btn btn-light">المراجعات</button>
+                <button type="button" data-report-type="notes" class="report-type-btn btn btn-light">ورقة الملاحظات</button>
                 <button type="button" data-report-type="period" class="report-type-btn btn btn-light">فترة زمنية</button>
                 <div id="periodFilterBar" class="hidden" style="display: flex; gap: 6px; align-items: center;">
                     <input type="date" id="reportStartDateInput" dir="ltr" class="input-field" style="padding: 5px 8px;">
@@ -1177,11 +1022,9 @@
             </div>
         </div>
     </div>
-
     <script>
     (function() {
         "use strict";
-
         // 1. بيانات السور الـ 114
         const SURAHS = [
             {id:1,name:"الفاتحة",ayahs:7,type:"مكية"},{id:2,name:"البقرة",ayahs:286,type:"مدنية"},{id:3,name:"آل عمران",ayahs:200,type:"مدنية"},
@@ -1223,28 +1066,14 @@
             {id:109,name:"الكافرون",ayahs:6,type:"مكية"},{id:110,name:"النصر",ayahs:3,type:"مدنية"},{id:111,name:"المسد",ayahs:5,type:"مكية"},
             {id:112,name:"الإخلاص",ayahs:4,type:"مكية"},{id:113,name:"الفلق",ayahs:5,type:"مكية"},{id:114,name:"الناس",ayahs:6,type:"مكية"}
         ];
-
         // شعار SVG بديل مدمج
         const FALLBACK_LOGO = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#fffdf9" stroke="#c5943a" stroke-width="5"/><text x="60" y="54" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="14" fill="#064e3b">مسجد</text><text x="60" y="76" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="17" fill="#064e3b">ابن تيمية</text></svg>');
         const logoImg = document.getElementById('headerLogoImg');
         if (logoImg) {
             logoImg.onerror = function() { this.onerror = null; this.src = FALLBACK_LOGO; };
         }
-
-        // المجموعات الأساسية الافتراضية
-        const DEFAULT_GROUPS = [
-            { id: 'zena-group-1', name: 'المجموعة الأولى - نباتاً حسناً', pin: '1111', description: 'المجموعة الأساسية الأولى - مسجد ابن تيمية' },
-            { id: 'zena-group-2', name: 'المجموعة الثانية - نباتاً حسناً', pin: '2222', description: 'المجموعة الأساسية الثانية - مسجد ابن تيمية' },
-            { id: 'zena-group-3', name: 'المجموعة الثالثة - نباتاً حسناً', pin: '3333', description: 'المجموعة الأساسية الثالثة - مسجد ابن تيمية' }
-        ];
-
-        // حالة التطبيق
+        // حالة التطبيق السحابية بالكامل
         const state = window.AppState = {
-            groups: [...DEFAULT_GROUPS],
-            masterPin: '1234',
-            masterUnlocked: false,
-            activeGroup: null,
-            pendingGroupForPin: null,
             students: [],
             activeStudentId: null,
             currentView: 'student',
@@ -1253,21 +1082,18 @@
             modalSelectedAyahs: new Set(),
             currentReportType: 'all',
             reportStudentId: null,
+            isTeacher: false,
             cloudReady: false,
-            deleteConfirmStep: 0,
-            deleteTargetStudent: null,
-            halaqaMainTitle: 'نباتاً حسناً - مسجد ابن تيمية',
-            cloudEnterGroup: null,
-            cloudLeaveGroup: null,
+            settings: {
+                teacherPin: '1234',
+                halaqaName: 'نباتاً حسناً - مسجد ابن تيمية',
+                roomId: 'ibn-taymiyyah-girls'
+            },
             cloudSaveStudent: null,
             cloudDeleteStudent: null,
-            cloudSaveGroupMeta: null,
-            cloudDeleteGroupMeta: null,
-            cloudSaveMasterSettings: null,
-            cloudRefreshGroups: null,
+            cloudSaveSettings: null,
             cloudManualRefresh: null
         };
-
         async function saveToCloud(stuObj) {
             if (!state.cloudReady || typeof state.cloudSaveStudent !== 'function') {
                 showToast('تعذر الحفظ: لم يكتمل الاتصال بـ Firebase بعد');
@@ -1275,23 +1101,20 @@
             }
             await state.cloudSaveStudent(stuObj);
         }
-
         let toastTimer = null;
         function showToast(msg) {
             const el = document.getElementById('toastBanner');
             el.textContent = msg;
             el.classList.remove('hidden');
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => el.classList.add('hidden'), 3000);
+            toastTimer = setTimeout(() => el.classList.add('hidden'), 2800);
         }
         window.showToast = showToast;
-
         window.updateSyncStatus = function(status, text, errorDetail = '') {
             const badge = document.getElementById('syncStatusBtn');
             const label = document.getElementById('syncStatusText');
             const alertBox = document.getElementById('cloudErrorBanner');
             const alertText = document.getElementById('cloudErrorText');
-
             badge.classList.remove('online', 'error');
             if (status === 'online') {
                 badge.classList.add('online');
@@ -1303,18 +1126,15 @@
             }
             label.textContent = text;
         };
-
         function nowLocalISO() {
             const d = new Date();
             d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
             return d.toISOString().slice(0, 16);
         }
-
         function formatDateAr(iso) {
             if (!iso) return '';
             return iso.replace('T', ' | ');
         }
-
         function formatRanges(arr) {
             if (!arr || !arr.length) return 'لا توجد آيات';
             const s = [...arr].sort((a,b) => a - b);
@@ -1330,15 +1150,12 @@
             res.push(start === prev ? `${start}` : `${start}-${prev}`);
             return res.join(' ، ');
         }
-
         function esc(str) {
-            return String(str || '').replace(/&/g,'&').replace(/</g,'<').replace(/>/g,'>').replace(/"/g,'"');
+            return String(str || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
         }
-
         function getActiveStudent() {
             return state.students.find(s => s.id === state.activeStudentId) || null;
         }
-
         function getSurahRec(student, surahId) {
             if (!student || !student.progress || !student.progress[surahId]) return { ayahs: [], sessions: [] };
             return {
@@ -1346,7 +1163,6 @@
                 sessions: student.progress[surahId].sessions || []
             };
         }
-
         function calcStats(student) {
             let completed = 0, inProgress = 0, ayahs = 0, revSurahs = 0, revSessions = 0;
             for (let i = 0; i < SURAHS.length; i++) {
@@ -1368,78 +1184,28 @@
                 pct: Math.round((ayahs / 6236) * 1000) / 10
             };
         }
-
-        function updateLayoutMode() {
-            const inGroup = Boolean(state.activeGroup);
-
-            document.getElementById('groupsHeaderActions').classList.toggle('hidden', inGroup);
-            document.getElementById('insideGroupHeaderActions').classList.toggle('hidden', !inGroup);
-            document.getElementById('studentsQuickBar').classList.toggle('hidden', !inGroup);
-
-            const groupPill = document.getElementById('activeGroupPill');
-            if (inGroup) {
-                groupPill.textContent = state.activeGroup.name;
-                groupPill.classList.remove('hidden');
-                document.getElementById('halaqaTitleBadge').textContent = state.activeGroup.name;
-                document.title = `رفيق الحفظ | ${state.activeGroup.name}`;
+        function updateTeacherUI() {
+            document.getElementById('halaqaTitleBadge').textContent = state.settings.halaqaName;
+            document.title = `رفيق الحفظ | ${state.settings.halaqaName}`;
+            document.getElementById('viewOnlyBanner').classList.toggle('hidden', state.isTeacher);
+            document.getElementById('teacherLoginBtn').classList.toggle('hidden', state.isTeacher);
+            const modePill = document.getElementById('modeIndicatorText');
+            if (state.isTeacher) {
+                modePill.textContent = 'وضع المعلم (مفعّل)';
+                modePill.classList.add('active-teacher');
             } else {
-                groupPill.classList.add('hidden');
-                document.getElementById('halaqaTitleBadge').textContent = state.halaqaMainTitle;
-                document.title = `رفيق الحفظ | ${state.halaqaMainTitle}`;
+                modePill.textContent = 'وضع العرض فقط';
+                modePill.classList.remove('active-teacher');
             }
-
-            document.getElementById('view-groups-hub').classList.toggle('hidden', inGroup);
-            if (!inGroup) {
-                document.getElementById('view-student').classList.add('hidden');
-                document.getElementById('view-all-students').classList.add('hidden');
-            } else {
-                document.getElementById('view-student').classList.toggle('hidden', state.currentView !== 'student');
-                document.getElementById('view-all-students').classList.toggle('hidden', state.currentView !== 'all-students');
+            const controls = document.querySelectorAll('.teacher-only-control');
+            for (let i = 0; i < controls.length; i++) {
+                controls[i].classList.toggle('hidden', !state.isTeacher);
             }
         }
-
-        function renderGroupsHub() {
-            const container = document.getElementById('groupsGridContainer');
-            if (!state.groups.length) {
-                container.innerHTML = '<div class="card" style="grid-column:1/-1; text-align:center;">لا توجد مجموعات مضافة حالياً.</div>';
-                return;
-            }
-            container.innerHTML = state.groups.map((grp, idx) => `
-                <div class="group-card" data-open-group="${esc(grp.id)}">
-                    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px;">
-                        <div class="group-icon">${idx + 1}</div>
-                        <span class="lock-pill">🔒 محمية برقم سري</span>
-                    </div>
-                    <div>
-                        <h3 style="font-size:1.2rem; font-weight:800; color:var(--emerald-950); margin-bottom:4px;">${esc(grp.name)}</h3>
-                        <p style="font-size:0.84rem; color:var(--slate-500);">${esc(grp.description || 'مجموعة تحفيظ القرآن الكريم')}</p>
-                    </div>
-                    <div style="display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid var(--stone-100);">
-                        <span style="font-size:0.8rem; font-weight:700; color:var(--emerald-700);">اضغط للدخول بالرقم السري</span>
-                        <span class="btn btn-emerald" style="padding:6px 14px; font-size:0.8rem;">فتح المجموعة ←</span>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        function renderManageGroupsList() {
-            const listEl = document.getElementById('manageGroupsList');
-            listEl.innerHTML = state.groups.map(grp => `
-                <div style="background:#fff; padding:10px 14px; border-radius:12px; border:1px solid var(--stone-200); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
-                    <div>
-                        <strong>${esc(grp.name)}</strong>
-                        <div style="font-size:0.78rem; color:var(--slate-500);">الرقم السري: <strong dir="ltr">${esc(grp.pin)}</strong> ${grp.description ? '• ' + esc(grp.description) : ''}</div>
-                    </div>
-                    ${state.groups.length > 1 ? `<button type="button" data-del-group="${esc(grp.id)}" class="btn btn-ghost-rose" style="padding:4px 10px; font-size:0.78rem; color:var(--rose-600); background:var(--rose-50);">حذف المجموعة</button>` : '<span class="badge">مجموعة أساسية</span>'}
-                </div>
-            `).join('');
-        }
-
         function renderQuickBar() {
             const bar = document.getElementById('studentsQuickBar');
-            if (!state.activeGroup) return;
             if (!state.students.length) {
-                bar.innerHTML = `<span style="font-size:0.8rem; color:#a7f3d0;">لا توجد طالبات مسجلات في «${esc(state.activeGroup.name)}» بعد</span>`;
+                bar.innerHTML = `<span style="font-size:0.8rem; color:#a7f3d0;">${state.cloudReady ? 'لا توجد طالبات مسجلات في السحابة بعد' : 'بانتظار الاتصال بالسحابة...'}</span>`;
                 return;
             }
             bar.innerHTML = state.students.map(stu => {
@@ -1451,24 +1217,50 @@
                 </button>`;
             }).join('');
         }
-
+        function renderStudentNotes() {
+            const stu = getActiveStudent();
+            if (!stu) return;
+            const notes = Array.isArray(stu.notes) ? stu.notes : [];
+            document.getElementById('notesCountBadgeTop').textContent = notes.length;
+            document.getElementById('notesSheetCountBadge').textContent = `${notes.length} ملاحظة`;
+            const noteDateInput = document.getElementById('studentNoteDateInput');
+            if (noteDateInput && !noteDateInput.value) {
+                noteDateInput.value = nowLocalISO();
+            }
+            const listEl = document.getElementById('studentNotesList');
+            if (!notes.length) {
+                listEl.innerHTML = `<div style="font-size:0.84rem; color:var(--slate-500); text-align:center; padding:12px;">لا توجد ملاحظات مسجلة لهذه الطالبة بعد.</div>`;
+                return;
+            }
+            // ترتيب الملاحظات من الأحدث إلى الأقدم حسب التاريخ
+            const sortedNotes = [...notes].sort((a, b) => (b.dateTime || '').localeCompare(a.dateTime || ''));
+            listEl.innerHTML = sortedNotes.map(note => `
+                <div class="note-item">
+                    <div class="note-text">${esc(note.text)}</div>
+                    <div class="note-meta">
+                        <span class="note-date-badge">📅 ${esc(formatDateAr(note.dateTime))}</span>
+                        ${state.isTeacher ? `<button type="button" data-del-note="${esc(note.id)}" title="حذف الملاحظة" style="color:var(--rose-600); font-weight:800; padding:2px 6px;">✕</button>` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
         function renderStudentDashboard() {
             const stu = getActiveStudent();
             const emptyEl = document.getElementById('emptyStateContainer');
             const dashEl = document.getElementById('studentDashboard');
-
             if (!stu) {
                 emptyEl.classList.remove('hidden');
                 dashEl.classList.add('hidden');
+                if (state.cloudReady) {
+                    document.getElementById('emptyStateTitle').textContent = 'لا توجد طالبات مسجلات في السحابة حالياً';
+                    document.getElementById('emptyStateDesc').textContent = 'فعّل وضع المعلم لإضافة أسماء الطالبات وحفظها مباشرة في Firebase.';
+                }
                 return;
             }
             emptyEl.classList.add('hidden');
             dashEl.classList.remove('hidden');
-
-            document.getElementById('studentGroupBadge').textContent = state.activeGroup ? state.activeGroup.name : 'المجموعة';
             document.getElementById('displayStudentName').textContent = stu.name;
             document.getElementById('studentAvatar').textContent = stu.name.trim().charAt(0) || 'ط';
-
             const st = calcStats(stu);
             document.getElementById('statCompletedSurahs').textContent = st.completed;
             document.getElementById('statInProgressSurahs').textContent = st.inProgress;
@@ -1477,17 +1269,15 @@
             document.getElementById('statTotalReviewSessions').textContent = `${st.revSessions} جلسة`;
             document.getElementById('overallPercentageText').textContent = `${st.pct}%`;
             document.getElementById('overallProgressBar').style.width = `${Math.min(100, st.pct)}%`;
-
+            renderStudentNotes();
             renderSurahsGrid();
         }
-
         function renderSurahsGrid() {
             const stu = getActiveStudent();
             if (!stu) return;
             const q = (document.getElementById('surahSearchInput').value || '').trim();
             const f = state.currentFilter;
             const grid = document.getElementById('surahsGrid');
-
             const items = [];
             for (let i = 0; i < SURAHS.length; i++) {
                 const s = SURAHS[i];
@@ -1496,23 +1286,18 @@
                 const done = count === s.ayahs;
                 const prog = count > 0 && count < s.ayahs;
                 const revCount = rec.sessions.filter(x => x.type === 'review').length;
-
                 if (f === 'completed' && !done) continue;
                 if (f === 'in-progress' && !prog) continue;
                 if (f === 'recited' && count === 0) continue;
                 if (f === 'reviewed' && revCount === 0) continue;
                 if (f === 'not-started' && count > 0) continue;
-
                 if (q && !s.name.includes(q) && String(s.id) !== q) continue;
-
                 const pct = Math.round((count / s.ayahs) * 100);
                 const cls = done ? 'completed' : (prog ? 'in-progress' : '');
                 const badge = done
                     ? '<span class="badge badge-emerald">تم الحفظ ✓</span>'
                     : (prog ? `<span class="badge badge-amber">${pct}%</span>` : '<span class="badge">لم يبدأ</span>');
-
                 const lastRec = rec.sessions.filter(x => x.type === 'recite').pop();
-
                 items.push(`
                     <div class="surah-card ${cls}" data-surah-id="${s.id}">
                         <div class="surah-top">
@@ -1539,46 +1324,38 @@
                     </div>
                 `);
             }
-
             grid.innerHTML = items.length ? items.join('') : '<div class="card" style="grid-column:1/-1; text-align:center;">لا توجد سور مطابقة.</div>';
         }
-
         function renderAllStudentsView() {
             const listEl = document.getElementById('allStudentsListContainer');
             const panelEl = document.getElementById('selectedStudentSummaryPanel');
-            if (state.activeGroup) {
-                document.getElementById('allStudentsGroupHeading').textContent = `سجل طالبات: ${state.activeGroup.name}`;
-            }
             const q = (document.getElementById('allStudentsSearchInput').value || '').trim();
             const list = state.students.filter(s => s.name.includes(q));
-
             if (!list.length) {
-                listEl.innerHTML = '<div class="card">لا توجد طالبات مسجلات في هذه المجموعة.</div>';
+                listEl.innerHTML = '<div class="card">لا توجد طالبات مسجلات في السحابة.</div>';
                 panelEl.innerHTML = '';
                 return;
             }
-
             if (!list.find(s => s.id === state.activeStudentId)) {
                 state.activeStudentId = list[0].id;
             }
-
             listEl.innerHTML = list.map(stu => {
                 const active = stu.id === state.activeStudentId;
                 const st = calcStats(stu);
+                const notesCount = Array.isArray(stu.notes) ? stu.notes.length : 0;
                 return `
                     <div data-select-stu="${stu.id}" style="cursor:pointer; padding:14px; border-radius:16px; border:1px solid var(--stone-200); background:${active ? 'var(--emerald-900)' : '#fff'}; color:${active ? '#fff' : 'inherit'}; display:flex; justify-content:space-between; align-items:center;">
                         <div>
                             <strong>${esc(stu.name)}</strong>
-                            <div style="font-size:0.78rem; opacity:0.85;">محفوظة: ${st.completed} • قيد الحفظ: ${st.inProgress}</div>
+                            <div style="font-size:0.78rem; opacity:0.85;">محفوظة: ${st.completed} • قيد الحفظ: ${st.inProgress} • ملاحظات: ${notesCount}</div>
                         </div>
                         <span class="badge" style="background:${active ? 'var(--amber-400)' : 'var(--stone-100)'}; color:#000;">${st.pct}%</span>
                     </div>
                 `;
             }).join('');
-
             const stu = getActiveStudent();
             const recited = SURAHS.map(s => ({ s, rec: getSurahRec(stu, s.id) })).filter(x => x.rec.ayahs.length > 0);
-
+            const notes = Array.isArray(stu.notes) ? [...stu.notes].sort((a, b) => (b.dateTime || '').localeCompare(a.dateTime || '')) : [];
             panelEl.innerHTML = `
                 <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid var(--stone-200);">
                     <h3 style="font-size:1.3rem; font-weight:800;">${esc(stu.name)}</h3>
@@ -1587,6 +1364,17 @@
                         <button type="button" data-open-full="${stu.id}" class="btn btn-emerald">فتح السجل الكامل</button>
                     </div>
                 </div>
+                ${notes.length > 0 ? `
+                    <div style="background:#fffdf7; border:1px solid #fde68a; border-radius:12px; padding:10px 12px; margin-bottom:14px;">
+                        <div style="font-weight:800; font-size:0.85rem; color:#78350f; margin-bottom:6px;">📝 أحدث الملاحظات (${notes.length}):</div>
+                        ${notes.slice(0, 3).map(n => `
+                            <div style="font-size:0.82rem; padding:4px 0; border-bottom:1px dashed #fde68a; display:flex; justify-content:space-between; gap:8px;">
+                                <span>${esc(n.text)}</span>
+                                <span style="color:#78350f; font-size:0.75rem; white-space:nowrap;">${esc(formatDateAr(n.dateTime))}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                ` : ''}
                 ${recited.length === 0 ? '<p style="color:var(--slate-500);">لم تبدأ التسميع بعد.</p>' : recited.map(({s, rec}) => `
                     <div data-surah-id="${s.id}" style="cursor:pointer; padding:10px 12px; border-radius:12px; border:1px solid var(--stone-200); margin-bottom:8px; background:var(--stone-50);">
                         <div style="display:flex; justify-content:space-between; font-weight:700;">
@@ -1598,72 +1386,43 @@
                 `).join('')}
             `;
         }
-
         function renderAll() {
-            updateLayoutMode();
-            if (!state.activeGroup) {
-                renderGroupsHub();
-            } else {
-                renderQuickBar();
-                if (state.currentView === 'student') renderStudentDashboard();
-                else renderAllStudentsView();
-            }
+            updateTeacherUI();
+            renderQuickBar();
+            if (state.currentView === 'student') renderStudentDashboard();
+            else renderAllStudentsView();
         }
         window.renderAll = renderAll;
-
-        // نافذة تأكيد الحذف على مرحلتين
-        function openDeleteStudentConfirm(stu) {
-            if (!stu || !state.activeGroup) return;
-            state.deleteTargetStudent = stu;
-            state.deleteConfirmStep = 1;
-            document.getElementById('deleteModalTitle').textContent = 'تأكيد حذف الطالبة (المرحلة 1 من 2)';
-            document.getElementById('deleteModalMessage').textContent = `هل تريدين حذف ملف الطالبة «${stu.name}»؟`;
-            document.getElementById('deleteModalSubWarning').textContent = 'سيُطلب منكِ تأكيد نهائي إضافي في الخطوة التالية قبل إتمام الحذف.';
-            document.getElementById('confirmDeleteStepBtn').textContent = 'نعم، متابعة';
-            document.getElementById('deleteConfirmModal').classList.remove('hidden');
-        }
-
-        function closeDeleteConfirmModal() {
-            state.deleteConfirmStep = 0;
-            state.deleteTargetStudent = null;
-            document.getElementById('deleteConfirmModal').classList.add('hidden');
-        }
-
         // نافذة السورة
         function openSurahModal(surahId) {
             const stu = getActiveStudent();
             const surah = SURAHS.find(s => s.id === surahId);
             if (!stu || !surah) return;
-
             state.modalSurahId = surahId;
             const rec = getSurahRec(stu, surahId);
             state.modalSelectedAyahs = new Set(rec.ayahs);
-
             document.getElementById('modalSurahName').textContent = `سورة ${surah.name}`;
             document.getElementById('modalTotalAyahs').textContent = surah.ayahs;
             document.getElementById('modalStudentName').textContent = stu.name;
             document.getElementById('recitationDateTimeInput').value = nowLocalISO();
             document.getElementById('reviewDateTimeInput').value = nowLocalISO();
-
             const qIn = document.getElementById('quickCountInput');
             const qSl = document.getElementById('quickCountSlider');
             qIn.max = qSl.max = surah.ayahs;
-
+            document.getElementById('modalTabsBar').classList.toggle('hidden', !state.isTeacher);
             switchModalTab('recite');
             updateSurahModalUI();
             renderModalHistory();
-
+            updateTeacherUI();
             document.getElementById('surahDetailModal').classList.remove('hidden');
         }
-
         function switchModalTab(tab) {
-            const isRecite = tab === 'recite';
+            const isRecite = tab === 'recite' || !state.isTeacher;
             document.getElementById('modalSection-recite').classList.toggle('hidden', !isRecite);
             document.getElementById('modalSection-review').classList.toggle('hidden', isRecite);
             document.getElementById('modalTabBtn-recite').className = isRecite ? 'btn btn-emerald' : 'btn btn-light';
             document.getElementById('modalTabBtn-review').className = !isRecite ? 'btn btn-indigo' : 'btn btn-light';
         }
-
         function updateSurahModalUI() {
             const surah = SURAHS.find(s => s.id === state.modalSurahId);
             if (!surah) return;
@@ -1674,7 +1433,6 @@
             document.getElementById('modalAyahRangeSummary').textContent = count === 0
                 ? 'لم يتم تسميع أي آية بعد.'
                 : `الآيات المسمّعة: ${formatRanges(Array.from(state.modalSelectedAyahs))}`;
-
             const grid = document.getElementById('ayahsNumbersGrid');
             let html = '';
             for (let i = 1; i <= surah.ayahs; i++) {
@@ -1683,7 +1441,6 @@
             }
             grid.innerHTML = html;
         }
-
         function renderModalHistory() {
             const stu = getActiveStudent();
             const rec = getSurahRec(stu, state.modalSurahId);
@@ -1701,12 +1458,11 @@
                     </div>
                     <div style="display:flex; align-items:center; gap:6px;">
                         <span style="color:var(--slate-500); font-size:0.75rem;">${esc(formatDateAr(sess.dateTime))}</span>
-                        <button type="button" data-del-sess="${esc(sess.id)}" style="color:var(--rose-600); font-weight:800;">✕</button>
+                        ${state.isTeacher ? `<button type="button" data-del-sess="${esc(sess.id)}" style="color:var(--rose-600); font-weight:800;">✕</button>` : ''}
                     </div>
                 </div>
             `).join('');
         }
-
         // التقارير وتوليد PDF مباشرة
         function openReportModal(stuId) {
             state.reportStudentId = stuId || state.activeStudentId;
@@ -1717,7 +1473,6 @@
             setReportType('all');
             document.getElementById('reportModal').classList.remove('hidden');
         }
-
         function setReportType(type) {
             state.currentReportType = type;
             document.querySelectorAll('.report-type-btn').forEach(b => {
@@ -1726,7 +1481,6 @@
             document.getElementById('periodFilterBar').classList.toggle('hidden', type !== 'period');
             renderReportPreview();
         }
-
         function renderReportPreview() {
             const stu = state.students.find(s => s.id === state.reportStudentId) || getActiveStudent();
             if (!stu) return;
@@ -1734,7 +1488,6 @@
             const type = state.currentReportType;
             let title = 'تقرير شامل بالحفظ';
             let rowsHtml = '';
-
             if (type === 'all' || type === 'completed') {
                 title = type === 'completed' ? 'كشف السور المحفوظة بالكامل' : 'تقرير شامل بجميع السور المسمّعة';
                 const list = SURAHS.map(s => ({ s, rec: getSurahRec(stu, s.id) }))
@@ -1771,6 +1524,20 @@
                             </tr>`).join('')}
                         </tbody>
                     </table>`;
+            } else if (type === 'notes') {
+                title = 'ورقة ملاحظات الطالبة';
+                const notes = Array.isArray(stu.notes) ? [...stu.notes].sort((a, b) => (b.dateTime || '').localeCompare(a.dateTime || '')) : [];
+                rowsHtml = notes.length === 0 ? '<p>لا توجد ملاحظات مسجلة لهذه الطالبة.</p>' : `
+                    <table>
+                        <thead><tr><th style="width:45px;">#</th><th>الملاحظة</th><th style="width:160px;">تاريخ الملاحظة</th></tr></thead>
+                        <tbody>
+                            ${notes.map((n, idx) => `<tr>
+                                <td>${idx + 1}</td>
+                                <td style="white-space:pre-wrap;">${esc(n.text)}</td>
+                                <td>${esc(formatDateAr(n.dateTime))}</td>
+                            </tr>`).join('')}
+                        </tbody>
+                    </table>`;
             } else if (type === 'period') {
                 const d1 = document.getElementById('reportStartDateInput').value;
                 const d2 = document.getElementById('reportEndDateInput').value;
@@ -1793,12 +1560,10 @@
                         </tbody>
                     </table>`;
             }
-
-            const headerGroupName = state.activeGroup ? `${state.halaqaMainTitle} — ${state.activeGroup.name}` : state.halaqaMainTitle;
             document.getElementById('printableReportArea').innerHTML = `
                 <div style="border-bottom:2px solid var(--emerald-800); padding-bottom:12px; margin-bottom:16px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
                     <div>
-                        <div style="font-size:0.8rem; color:var(--emerald-700); font-weight:700;">${esc(headerGroupName)}</div>
+                        <div style="font-size:0.8rem; color:var(--emerald-700); font-weight:700;">${esc(state.settings.halaqaName)}</div>
                         <h2 style="font-size:1.25rem; font-weight:800;">${title}</h2>
                     </div>
                     <div style="font-size:0.85rem;">
@@ -1809,15 +1574,12 @@
                 ${rowsHtml}
             `;
         }
-
         async function downloadReportAsPdf(btn) {
             const stu = state.students.find(s => s.id === state.reportStudentId) || getActiveStudent();
             const element = document.getElementById('printableReportArea');
             if (!element) return;
-
             const safeName = (stu ? stu.name : 'طالبة').replace(/\s+/g, '_');
             const filename = `تقرير_${safeName}_${nowLocalISO().slice(0, 10)}.pdf`;
-
             if (typeof window.html2pdf === 'function') {
                 const origText = btn.textContent;
                 btn.disabled = true;
@@ -1842,150 +1604,22 @@
                 window.print();
             }
         }
-
         // ربط الأحداث الفورية
         document.addEventListener('click', async function(e) {
-            const target = e.target.closest('button, [data-open-group], [data-del-group], [data-surah-id], [data-select-stu], [data-open-full], [data-report-stu], [data-del-sess]');
+            const target = e.target.closest('button, [data-surah-id], [data-select-stu], [data-open-full], [data-report-stu], [data-del-sess], [data-del-note]');
             if (!target) return;
-
-            // تحديث المزامنة
+            // زر المزامنة اليدوية الفورية من السحابة
             if (target.id === 'btnManualSync' || target.id === 'syncStatusBtn' || target.id === 'retryCloudBtn') {
-                if (state.activeGroup && typeof state.cloudManualRefresh === 'function') {
+                if (typeof state.cloudManualRefresh === 'function') {
                     await state.cloudManualRefresh();
-                } else if (typeof state.cloudRefreshGroups === 'function') {
-                    await state.cloudRefreshGroups();
                 }
                 return;
             }
-            if (target.id === 'btnRefreshGroups') {
-                if (typeof state.cloudRefreshGroups === 'function') {
-                    await state.cloudRefreshGroups();
-                }
-                return;
-            }
-
-            // فتح نافذة الرقم السري عند الضغط على إحدى المجموعات
-            if (target.dataset.openGroup) {
-                const grp = state.groups.find(g => g.id === target.dataset.openGroup);
-                if (!grp) return;
-                state.pendingGroupForPin = grp;
-                document.getElementById('groupPinModalTitle').textContent = `الدخول إلى: ${grp.name}`;
-                document.getElementById('groupPinModalDesc').textContent = `أدخلي الرقم السري الخاص بـ «${grp.name}» لعرض طالبات المجموعة:`;
-                document.getElementById('groupPinInput').value = '';
-                document.getElementById('groupPinError').classList.add('hidden');
-                document.getElementById('groupPinModal').classList.remove('hidden');
-                setTimeout(() => document.getElementById('groupPinInput').focus(), 30);
-                return;
-            }
-            if (target.id === 'closeGroupPinModalBtn' || target.id === 'cancelGroupPinModalBtn') {
-                state.pendingGroupForPin = null;
-                document.getElementById('groupPinModal').classList.add('hidden');
-                return;
-            }
-
-            // العودة من المجموعة إلى شاشة المجموعات الرئيسية
-            if (target.id === 'btnExitGroup') {
-                if (typeof state.cloudLeaveGroup === 'function') {
-                    state.cloudLeaveGroup();
-                }
-                state.activeGroup = null;
-                state.students = [];
-                state.activeStudentId = null;
-                state.currentView = 'student';
-                document.getElementById('navBtn-student').classList.add('active');
-                document.getElementById('navBtn-all-students').classList.remove('active');
-                renderAll();
-                showToast('تم الخروج إلى قائمة المجموعات');
-                return;
-            }
-
-            // إدارة المجموعات (إضافة / حذف)
-            if (target.id === 'btnOpenManageGroups' || target.id === 'btnHeroAddGroup') {
-                document.getElementById('masterPinVerifyInput').value = '';
-                document.getElementById('masterPinError').classList.add('hidden');
-                document.getElementById('masterAuthSection').classList.toggle('hidden', state.masterUnlocked);
-                document.getElementById('masterGroupsPanel').classList.toggle('hidden', !state.masterUnlocked);
-                if (state.masterUnlocked) renderManageGroupsList();
-                document.getElementById('manageGroupsModal').classList.remove('hidden');
-                return;
-            }
-            if (target.id === 'closeManageGroupsBtn' || target.id === 'doneManageGroupsBtn') {
-                document.getElementById('manageGroupsModal').classList.add('hidden');
-                return;
-            }
-            if (target.id === 'btnVerifyMasterPin') {
-                const entered = document.getElementById('masterPinVerifyInput').value.trim();
-                if (entered === state.masterPin) {
-                    state.masterUnlocked = true;
-                    document.getElementById('masterAuthSection').classList.add('hidden');
-                    document.getElementById('masterGroupsPanel').classList.remove('hidden');
-                    renderManageGroupsList();
-                } else {
-                    document.getElementById('masterPinError').classList.remove('hidden');
-                }
-                return;
-            }
-            if (target.id === 'btnSaveMasterPin') {
-                const newPin = document.getElementById('newMasterPinInput').value.trim();
-                if (!newPin) return;
-                state.masterPin = newPin;
-                document.getElementById('newMasterPinInput').value = '';
-                if (typeof state.cloudSaveMasterSettings === 'function') {
-                    await state.cloudSaveMasterSettings();
-                }
-                showToast('تم تحديث كود الإدارة العام');
-                return;
-            }
-            if (target.dataset.delGroup) {
-                if (state.groups.length <= 1) return;
-                const gid = target.dataset.delGroup;
-                state.groups = state.groups.filter(g => g.id !== gid);
-                renderManageGroupsList();
-                renderAll();
-                if (typeof state.cloudDeleteGroupMeta === 'function') {
-                    await state.cloudDeleteGroupMeta(gid);
-                }
-                showToast('تم حذف المجموعة');
-                return;
-            }
-
-            // إعدادات المجموعة الحالية (تعديل اسمها أو رقمها السري)
-            if (target.id === 'groupSettingsBtn') {
-                if (!state.activeGroup) return;
-                document.getElementById('editGroupNameInput').value = state.activeGroup.name;
-                document.getElementById('editGroupDescInput').value = state.activeGroup.description || '';
-                document.getElementById('editGroupPinInput').value = state.activeGroup.pin;
-                document.getElementById('groupSettingsModal').classList.remove('hidden');
-                return;
-            }
-            if (target.id === 'closeGroupSettingsBtn' || target.id === 'cancelGroupSettingsBtn') {
-                document.getElementById('groupSettingsModal').classList.add('hidden');
-                return;
-            }
-            if (target.id === 'saveGroupSettingsBtn') {
-                if (!state.activeGroup) return;
-                const newName = document.getElementById('editGroupNameInput').value.trim();
-                const newDesc = document.getElementById('editGroupDescInput').value.trim();
-                const newPin = document.getElementById('editGroupPinInput').value.trim();
-                if (newName) state.activeGroup.name = newName;
-                state.activeGroup.description = newDesc;
-                if (newPin) state.activeGroup.pin = newPin;
-
-                const idx = state.groups.findIndex(g => g.id === state.activeGroup.id);
-                if (idx >= 0) state.groups[idx] = { ...state.activeGroup };
-
-                document.getElementById('groupSettingsModal').classList.add('hidden');
-                renderAll();
-                if (typeof state.cloudSaveGroupMeta === 'function') {
-                    await state.cloudSaveGroupMeta(state.activeGroup);
-                }
-                showToast('تم حفظ إعدادات المجموعة في السحابة');
-                return;
-            }
-
-            // التنقل داخل المجموعة
+            // التنقل
             if (target.id === 'navBtn-student') {
                 state.currentView = 'student';
+                document.getElementById('view-student').classList.remove('hidden');
+                document.getElementById('view-all-students').classList.add('hidden');
                 target.classList.add('active');
                 document.getElementById('navBtn-all-students').classList.remove('active');
                 renderAll();
@@ -1993,12 +1627,81 @@
             }
             if (target.id === 'navBtn-all-students') {
                 state.currentView = 'all-students';
+                document.getElementById('view-all-students').classList.remove('hidden');
+                document.getElementById('view-student').classList.add('hidden');
                 target.classList.add('active');
                 document.getElementById('navBtn-student').classList.remove('active');
                 renderAll();
                 return;
             }
-
+            // التمرير أو طي ورقة الملاحظات
+            if (target.id === 'btnScrollToNotes') {
+                const sec = document.getElementById('studentNotesSection');
+                if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                return;
+            }
+            if (target.id === 'btnToggleNotesBody') {
+                document.getElementById('studentNotesBody').classList.toggle('hidden');
+                return;
+            }
+            // حذف ملاحظة (للمعلم فقط)
+            if (target.dataset.delNote && state.isTeacher) {
+                const stu = getActiveStudent();
+                if (!stu || !Array.isArray(stu.notes)) return;
+                stu.notes = stu.notes.filter(n => n.id !== target.dataset.delNote);
+                renderStudentNotes();
+                await saveToCloud(stu);
+                showToast('تم حذف الملاحظة من السحابة');
+                return;
+            }
+            // دخول وخروج المعلم
+            if (target.id === 'teacherLoginBtn' || target.id === 'bannerLoginBtn') {
+                document.getElementById('teacherPinInput').value = '';
+                document.getElementById('teacherLoginError').classList.add('hidden');
+                document.getElementById('teacherLoginModal').classList.remove('hidden');
+                setTimeout(() => document.getElementById('teacherPinInput').focus(), 30);
+                return;
+            }
+            if (target.id === 'closeLoginModalBtn' || target.id === 'cancelLoginModalBtn') {
+                document.getElementById('teacherLoginModal').classList.add('hidden');
+                return;
+            }
+            if (target.id === 'teacherLogoutBtn') {
+                state.isTeacher = false;
+                renderAll();
+                showToast('تم الخروج من وضع المعلم');
+                return;
+            }
+            // إعدادات المعلم
+            if (target.id === 'teacherSettingsBtn') {
+                document.getElementById('settingHalaqaNameInput').value = state.settings.halaqaName;
+                document.getElementById('settingNewPinInput').value = '';
+                document.getElementById('settingRoomIdInput').value = state.settings.roomId || 'ibn-taymiyyah-girls';
+                document.getElementById('teacherSettingsModal').classList.remove('hidden');
+                return;
+            }
+            if (target.id === 'closeSettingsModalBtn' || target.id === 'cancelSettingsBtn') {
+                document.getElementById('teacherSettingsModal').classList.add('hidden');
+                return;
+            }
+            if (target.id === 'saveSettingsBtn') {
+                const pin = document.getElementById('settingNewPinInput').value.trim();
+                const name = document.getElementById('settingHalaqaNameInput').value.trim();
+                const room = document.getElementById('settingRoomIdInput').value.trim();
+                if (pin) state.settings.teacherPin = pin;
+                if (name) state.settings.halaqaName = name;
+                if (room) state.settings.roomId = room;
+                document.getElementById('teacherSettingsModal').classList.add('hidden');
+                renderAll();
+                if (typeof state.cloudSaveSettings === 'function') {
+                    await state.cloudSaveSettings();
+                }
+                if (typeof state.cloudManualRefresh === 'function') {
+                    await state.cloudManualRefresh();
+                }
+                showToast('تم حفظ الإعدادات في السحابة');
+                return;
+            }
             // إضافة / تعديل / حذف طالبة
             if (target.id === 'btnNewStudentTop' || target.id === 'btnAddFirstStudent') {
                 document.getElementById('studentFormModalTitle').textContent = 'تسجيل طالبة جديدة';
@@ -2024,42 +1727,16 @@
             if (target.id === 'btnDeleteStudent') {
                 const stu = getActiveStudent();
                 if (!stu) return;
-                openDeleteStudentConfirm(stu);
+                const deletedId = stu.id;
+                state.students = state.students.filter(s => s.id !== deletedId);
+                state.activeStudentId = state.students[0] ? state.students[0].id : null;
+                renderAll();
+                if (typeof state.cloudDeleteStudent === 'function') {
+                    await state.cloudDeleteStudent(deletedId);
+                }
+                showToast('تم حذف الطالبة من السحابة');
                 return;
             }
-            if (target.id === 'closeDeleteModalBtn' || target.id === 'cancelDeleteModalBtn') {
-                closeDeleteConfirmModal();
-                return;
-            }
-            if (target.id === 'confirmDeleteStepBtn') {
-                const stu = state.deleteTargetStudent;
-                if (!stu) {
-                    closeDeleteConfirmModal();
-                    return;
-                }
-                if (state.deleteConfirmStep === 1) {
-                    state.deleteConfirmStep = 2;
-                    document.getElementById('deleteModalTitle').textContent = 'تأكيد نهائي أخير (المرحلة 2 من 2)';
-                    document.getElementById('deleteModalMessage').textContent = `تحذير: أنتِ على وشك حذف «${stu.name}» نهائياً!`;
-                    document.getElementById('deleteModalSubWarning').textContent = 'سيتم حذف جميع بيانات الحفظ والمراجعة الخاصة بهذه الطالبة من السحابة ولا يمكن استرجاعها بعد ذلك.';
-                    document.getElementById('confirmDeleteStepBtn').textContent = 'تأكيد الحذف النهائي';
-                    return;
-                }
-                if (state.deleteConfirmStep === 2) {
-                    const deletedId = stu.id;
-                    const deletedName = stu.name;
-                    closeDeleteConfirmModal();
-                    state.students = state.students.filter(s => s.id !== deletedId);
-                    state.activeStudentId = state.students[0] ? state.students[0].id : null;
-                    renderAll();
-                    if (typeof state.cloudDeleteStudent === 'function') {
-                        await state.cloudDeleteStudent(deletedId);
-                    }
-                    showToast(`تم حذف الطالبة «${deletedName}» من السحابة`);
-                    return;
-                }
-            }
-
             // اختيار طالبة
             if (target.dataset.stuId) {
                 state.activeStudentId = target.dataset.stuId;
@@ -2076,7 +1753,6 @@
                 document.getElementById('navBtn-student').click();
                 return;
             }
-
             // التصفية
             if (target.classList.contains('filter-btn')) {
                 state.currentFilter = target.dataset.filter;
@@ -2085,7 +1761,6 @@
                 renderSurahsGrid();
                 return;
             }
-
             // نافذة السورة
             if (target.dataset.surahId) {
                 openSurahModal(Number(target.dataset.surahId));
@@ -2116,14 +1791,14 @@
                 updateSurahModalUI();
                 return;
             }
-            if (target.dataset.ayah) {
+            if (target.dataset.ayah && state.isTeacher) {
                 const n = Number(target.dataset.ayah);
                 if (state.modalSelectedAyahs.has(n)) state.modalSelectedAyahs.delete(n);
                 else state.modalSelectedAyahs.add(n);
                 updateSurahModalUI();
                 return;
             }
-            if (target.id === 'saveReciteBtn') {
+            if (target.id === 'saveReciteBtn' && state.isTeacher) {
                 const stu = getActiveStudent();
                 const s = SURAHS.find(x => x.id === state.modalSurahId);
                 if (!stu || !s) return;
@@ -2149,7 +1824,7 @@
                 showToast(`تم حفظ ومزامنة سورة ${s.name}`);
                 return;
             }
-            if (target.id === 'saveReviewBtn') {
+            if (target.id === 'saveReviewBtn' && state.isTeacher) {
                 const stu = getActiveStudent();
                 const s = SURAHS.find(x => x.id === state.modalSurahId);
                 if (!stu || !s) return;
@@ -2172,7 +1847,7 @@
                 showToast('تم تسجيل ومزامنة المراجعة');
                 return;
             }
-            if (target.dataset.delSess) {
+            if (target.dataset.delSess && state.isTeacher) {
                 const stu = getActiveStudent();
                 const rec = getSurahRec(stu, state.modalSurahId);
                 rec.sessions = rec.sessions.filter(x => x.id !== target.dataset.delSess);
@@ -2183,7 +1858,6 @@
                 showToast('تم حذف الجلسة من السحابة');
                 return;
             }
-
             // التقارير
             if (target.id === 'btnOpenReportMain') {
                 openReportModal(state.activeStudentId);
@@ -2209,78 +1883,64 @@
                 await downloadReportAsPdf(target);
                 return;
             }
-
-            // تصدير واستيراد بيانات المجموعة الحالية
+            // تصدير واستيراد (للمعلم فقط)
             if (target.id === 'btnExportBackup') {
-                if (!state.activeGroup) return;
-                const blob = new Blob([JSON.stringify({ group: state.activeGroup.name, students: state.students }, null, 2)], { type: 'application/json' });
+                if (!state.isTeacher) return;
+                const blob = new Blob([JSON.stringify({ students: state.students }, null, 2)], { type: 'application/json' });
                 const a = document.createElement('a');
                 a.href = URL.createObjectURL(blob);
-                a.download = `${state.activeGroup.name.replace(/\s+/g, '_')}_${nowLocalISO().slice(0,10)}.json`;
+                a.download = `رفيق_الحفظ_${nowLocalISO().slice(0,10)}.json`;
                 a.click();
-                showToast('تم تنزيل نسخة احتياطية للمجموعة');
+                showToast('تم تنزيل نسخة احتياطية JSON');
                 return;
             }
             if (target.id === 'btnImportBackup') {
-                if (!state.activeGroup) return;
+                if (!state.isTeacher) return;
                 document.getElementById('backupFileInput').click();
                 return;
             }
         });
-
-        // التحقق من الرقم السري للمجموعة والدخول إليها
-        document.getElementById('groupPinForm').addEventListener('submit', async function(e) {
+        // النماذج والمدخلات
+        document.getElementById('teacherLoginForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            const grp = state.pendingGroupForPin;
-            if (!grp) return;
-            const enteredPin = document.getElementById('groupPinInput').value.trim();
-            if (enteredPin === String(grp.pin)) {
-                state.activeGroup = grp;
-                state.pendingGroupForPin = null;
-                state.students = [];
-                state.activeStudentId = null;
-                document.getElementById('groupPinModal').classList.add('hidden');
+            const val = document.getElementById('teacherPinInput').value.trim();
+            if (val === state.settings.teacherPin) {
+                state.isTeacher = true;
+                document.getElementById('teacherLoginModal').classList.add('hidden');
+                document.getElementById('studentNoteDateInput').value = nowLocalISO();
                 renderAll();
-                if (typeof state.cloudEnterGroup === 'function') {
-                    await state.cloudEnterGroup(grp.id);
-                }
-                showToast(`مرحباً بكِ في ${grp.name}`);
+                showToast('تم تفعيل وضع المعلم');
             } else {
-                document.getElementById('groupPinError').classList.remove('hidden');
+                document.getElementById('teacherLoginError').classList.remove('hidden');
             }
         });
-
-        // إنشاء مجموعة جديدة
-        document.getElementById('createGroupForm').addEventListener('submit', async function(e) {
+        // نموذج إضافة ملاحظة جديدة للطالبة
+        document.getElementById('studentNoteForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-            const name = document.getElementById('newGroupNameInput').value.trim();
-            const pin = document.getElementById('newGroupPinInput').value.trim();
-            const desc = document.getElementById('newGroupDescInput').value.trim();
-            if (!name || !pin) return;
-
-            const newGrp = {
-                id: 'grp_' + Date.now(),
-                name,
-                pin,
-                description: desc
-            };
-            state.groups.push(newGrp);
-            document.getElementById('newGroupNameInput').value = '';
-            document.getElementById('newGroupPinInput').value = '';
-            document.getElementById('newGroupDescInput').value = '';
-            renderManageGroupsList();
-            renderAll();
-            if (typeof state.cloudSaveGroupMeta === 'function') {
-                await state.cloudSaveGroupMeta(newGrp);
-            }
-            showToast(`تم إنشاء «${name}» برقم سري: ${pin}`);
+            if (!state.isTeacher) return;
+            const stu = getActiveStudent();
+            if (!stu) return;
+            const textEl = document.getElementById('studentNoteTextInput');
+            const dateEl = document.getElementById('studentNoteDateInput');
+            const text = textEl.value.trim();
+            if (!text) return;
+            const dateTime = dateEl.value || nowLocalISO();
+            if (!Array.isArray(stu.notes)) stu.notes = [];
+            stu.notes.push({
+                id: 'note_' + Date.now(),
+                text,
+                dateTime
+            });
+            textEl.value = '';
+            dateEl.value = nowLocalISO();
+            renderStudentNotes();
+            await saveToCloud(stu);
+            showToast('تم حفظ الملاحظة ومزامنتها في السحابة');
         });
-
-        // إضافة / تعديل طالبة داخل المجموعة
         document.getElementById('studentForm').addEventListener('submit', async function(e) {
             e.preventDefault();
             const name = document.getElementById('studentNameInput').value.trim();
-            if (!name || !state.activeGroup) return;
+            if (!name) return;
             const editId = document.getElementById('editingStudentIdInput').value;
             let targetStu = null;
             if (editId) {
@@ -2288,7 +1948,7 @@
                 if (targetStu) targetStu.name = name;
             } else {
                 const id = 'stu_' + Date.now();
-                targetStu = { id, name, groupId: state.activeGroup.id, progress: {} };
+                targetStu = { id, name, progress: {}, notes: [] };
                 state.students.push(targetStu);
                 state.activeStudentId = id;
             }
@@ -2297,13 +1957,12 @@
             await saveToCloud(targetStu);
             showToast('تم حفظ بيانات الطالبة في Firebase');
         });
-
         document.getElementById('surahSearchInput').addEventListener('input', renderSurahsGrid);
         document.getElementById('allStudentsSearchInput').addEventListener('input', renderAllStudentsView);
         document.getElementById('reportStartDateInput').addEventListener('change', renderReportPreview);
         document.getElementById('reportEndDateInput').addEventListener('change', renderReportPreview);
-
         function handleQuickSlider(e) {
+            if (!state.isTeacher) return;
             const s = SURAHS.find(x => x.id === state.modalSurahId);
             if (!s) return;
             let c = Math.max(0, Math.min(s.ayahs, parseInt(e.target.value, 10) || 0));
@@ -2313,9 +1972,8 @@
         }
         document.getElementById('quickCountInput').addEventListener('input', handleQuickSlider);
         document.getElementById('quickCountSlider').addEventListener('input', handleQuickSlider);
-
         document.getElementById('backupFileInput').addEventListener('change', function(e) {
-            if (!state.activeGroup) return;
+            if (!state.isTeacher) return;
             const file = e.target.files[0];
             if (!file) return;
             const reader = new FileReader();
@@ -2330,7 +1988,7 @@
                         for (const stu of arr) {
                             await saveToCloud(stu);
                         }
-                        showToast('تم استيراد بيانات المجموعة إلى Firebase');
+                        showToast('تم رفع واستيراد جميع البيانات إلى Firebase');
                     }
                 } catch (err) {
                     showToast('ملف غير صالح');
@@ -2338,16 +1996,13 @@
             };
             reader.readAsText(file);
         });
-
         renderAll();
     })();
     </script>
-
     <!-- وحدة المزامنة السحابية المباشرة عبر Firebase Firestore (مشروع zena-76009) -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
         import { getFirestore, doc, getDoc, getDocs, setDoc, deleteDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-
         const FIREBASE_CONFIG = {
             apiKey: "AIzaSyBjlou9QMUPciPjK9k5Y3-K6H3JQPWwf6k",
             authDomain: "zena-76009.firebaseapp.com",
@@ -2356,174 +2011,100 @@
             messagingSenderId: "89595590071",
             appId: "1:89595590071:web:adab4e5f9a06c4f2e76432"
         };
-
-        const ROOT_SPACE = 'zena-hub';
         const state = window.AppState;
         let db = null;
-        let unsubscribeStudents = null;
-
-        function getGroupsCollection() {
-            return collection(db, 'artifacts', ROOT_SPACE, 'public', 'data', 'groups');
+        let unsubscribe = null;
+        function getRoomId() {
+            return (state.settings && state.settings.roomId) || 'ibn-taymiyyah-girls';
         }
-
-        function getMasterMetaDoc() {
-            return doc(db, 'artifacts', ROOT_SPACE, 'public', 'data', 'meta', 'master');
+        function getStudentsCollection() {
+            return collection(db, 'artifacts', getRoomId(), 'public', 'data', 'students');
         }
-
-        function getGroupStudentsCollection(groupId) {
-            return collection(db, 'artifacts', groupId, 'public', 'data', 'students');
+        function getSettingsDoc() {
+            return doc(db, 'artifacts', getRoomId(), 'public', 'data', 'meta', 'settings');
         }
-
-        async function loadGroupsFromCloud() {
-            if (!db) return;
-            try {
-                window.updateSyncStatus('syncing', 'جاري جلب المجموعات...');
-                try {
-                    const masterSnap = await getDoc(getMasterMetaDoc());
-                    if (masterSnap.exists() && masterSnap.data().masterPin) {
-                        state.masterPin = masterSnap.data().masterPin;
-                    }
-                } catch (e) {}
-
-                const snap = await getDocs(getGroupsCollection());
-                if (snap.empty) {
-                    for (const grp of state.groups) {
-                        await setDoc(doc(getGroupsCollection(), grp.id), grp);
-                    }
-                } else {
-                    const loaded = [];
-                    snap.forEach(d => {
-                        const val = d.data();
-                        if (val && val.name) loaded.push({ ...val, id: d.id });
-                    });
-                    if (loaded.length > 0) {
-                        state.groups = loaded;
-                    }
-                }
-                window.renderAll();
-                window.updateSyncStatus('online', `متصل بـ Firebase (${state.groups.length} مجموعات)`);
-            } catch (err) {
-                window.updateSyncStatus('error', 'خطأ في جلب المجموعات', err.message || err.code);
-            }
-        }
-
-        function startGroupStudentsListener(groupId) {
-            if (unsubscribeStudents) unsubscribeStudents();
-            unsubscribeStudents = onSnapshot(getGroupStudentsCollection(groupId), (querySnap) => {
+        function startStudentsListener() {
+            if (unsubscribe) unsubscribe();
+            unsubscribe = onSnapshot(getStudentsCollection(), (querySnap) => {
                 const remoteList = [];
                 querySnap.forEach((d) => {
                     const val = d.data();
                     if (val && val.name) {
-                        remoteList.push({ ...val, id: d.id });
+                        remoteList.push({ notes: [], ...val, id: d.id });
                     }
                 });
-
                 remoteList.sort((a, b) => a.name.localeCompare(b.name, 'ar'));
                 state.students = remoteList;
-
                 if (state.students.length > 0 && !state.students.find(s => s.id === state.activeStudentId)) {
                     state.activeStudentId = state.students[0].id;
                 } else if (state.students.length === 0) {
                     state.activeStudentId = null;
                 }
-
                 window.renderAll();
-                window.updateSyncStatus('online', `${state.activeGroup ? state.activeGroup.name : 'المجموعة'} (${state.students.length} طالبة)`);
+                window.updateSyncStatus('online', `متصل بـ Firebase (${state.students.length} طالبة)`);
             }, (err) => {
+                state.cloudReady = false;
                 window.updateSyncStatus('error', 'خطأ في المزامنة', err.message || err.code);
             });
         }
-
         async function initFirebaseSync() {
             try {
                 window.updateSyncStatus('syncing', 'جاري الاتصال بـ Firebase...');
                 const app = initializeApp(FIREBASE_CONFIG);
                 db = getFirestore(app);
                 state.cloudReady = true;
-
-                await loadGroupsFromCloud();
-
-                state.cloudEnterGroup = async function(groupId) {
-                    if (!db || !groupId) return;
-                    window.updateSyncStatus('syncing', 'جاري تحميل طالبات المجموعة...');
-                    startGroupStudentsListener(groupId);
-                };
-
-                state.cloudLeaveGroup = function() {
-                    if (unsubscribeStudents) {
-                        unsubscribeStudents();
-                        unsubscribeStudents = null;
+                // جلب الإعدادات السحابية إن وجدت
+                try {
+                    const settingsSnap = await getDoc(getSettingsDoc());
+                    if (settingsSnap.exists()) {
+                        const remoteSettings = settingsSnap.data();
+                        if (remoteSettings.halaqaName === 'مجموعة فتيات مسجد ابن تيمية') {
+                            remoteSettings.halaqaName = 'نباتاً حسناً - مسجد ابن تيمية';
+                        }
+                        state.settings = { ...state.settings, ...remoteSettings };
                     }
-                    window.updateSyncStatus('online', `متصل بـ Firebase (${state.groups.length} مجموعات)`);
-                };
-
+                } catch (e) {}
+                // بدء الاستماع الفوري لبيانات الطالبات
+                startStudentsListener();
                 state.cloudSaveStudent = async function(stuObj) {
-                    if (!db || !stuObj || !state.activeGroup) return;
+                    if (!db || !stuObj) return;
                     try {
                         window.updateSyncStatus('syncing', 'جاري الحفظ في السحابة...');
-                        await setDoc(doc(getGroupStudentsCollection(state.activeGroup.id), String(stuObj.id)), stuObj);
-                        window.updateSyncStatus('online', `${state.activeGroup.name} (${state.students.length} طالبة)`);
+                        await setDoc(doc(getStudentsCollection(), String(stuObj.id)), stuObj);
+                        window.updateSyncStatus('online', `متصل بـ Firebase (${state.students.length} طالبة)`);
                     } catch (err) {
                         window.updateSyncStatus('error', 'فشل الحفظ', err.message || err.code);
                     }
                 };
-
                 state.cloudDeleteStudent = async function(stuId) {
-                    if (!db || !stuId || !state.activeGroup) return;
+                    if (!db || !stuId) return;
                     try {
-                        await deleteDoc(doc(getGroupStudentsCollection(state.activeGroup.id), String(stuId)));
+                        await deleteDoc(doc(getStudentsCollection(), String(stuId)));
                     } catch (err) {
                         window.updateSyncStatus('error', 'فشل الحذف', err.message || err.code);
                     }
                 };
-
-                state.cloudSaveGroupMeta = async function(grpObj) {
-                    if (!db || !grpObj) return;
-                    try {
-                        await setDoc(doc(getGroupsCollection(), String(grpObj.id)), grpObj);
-                    } catch (err) {
-                        window.updateSyncStatus('error', 'فشل حفظ المجموعة', err.message || err.code);
-                    }
-                };
-
-                state.cloudDeleteGroupMeta = async function(grpId) {
-                    if (!db || !grpId) return;
-                    try {
-                        await deleteDoc(doc(getGroupsCollection(), String(grpId)));
-                    } catch (err) {
-                        window.updateSyncStatus('error', 'فشل حذف المجموعة', err.message || err.code);
-                    }
-                };
-
-                state.cloudSaveMasterSettings = async function() {
+                state.cloudSaveSettings = async function() {
                     if (!db) return;
                     try {
-                        await setDoc(getMasterMetaDoc(), { masterPin: state.masterPin });
-                    } catch (err) {}
+                        await setDoc(getSettingsDoc(), state.settings);
+                    } catch (err) {
+                        window.updateSyncStatus('error', 'فشل حفظ الإعدادات', err.message || err.code);
+                    }
                 };
-
-                state.cloudRefreshGroups = async function() {
-                    await loadGroupsFromCloud();
-                    window.showToast('تم تحديث قائمة المجموعات');
-                };
-
                 state.cloudManualRefresh = async function() {
                     if (!db) {
                         await initFirebaseSync();
                         return;
                     }
-                    if (!state.activeGroup) {
-                        await loadGroupsFromCloud();
-                        return;
-                    }
                     try {
                         window.updateSyncStatus('syncing', 'جاري تحديث البيانات...');
-                        startGroupStudentsListener(state.activeGroup.id);
-                        const snap = await getDocs(getGroupStudentsCollection(state.activeGroup.id));
+                        startStudentsListener();
+                        const snap = await getDocs(getStudentsCollection());
                         const remoteList = [];
                         snap.forEach((d) => {
                             const val = d.data();
-                            if (val && val.name) remoteList.push({ ...val, id: d.id });
+                            if (val && val.name) remoteList.push({ notes: [], ...val, id: d.id });
                         });
                         remoteList.sort((a, b) => a.name.localeCompare(b.name, 'ar'));
                         state.students = remoteList;
@@ -2531,19 +2112,17 @@
                             state.activeStudentId = state.students[0].id;
                         }
                         window.renderAll();
-                        window.updateSyncStatus('online', `${state.activeGroup.name} (${state.students.length} طالبة)`);
-                        window.showToast('تم تحديث بيانات المجموعة من Firebase');
+                        window.updateSyncStatus('online', `متصل بـ Firebase (${state.students.length} طالبة)`);
+                        window.showToast('تم تحديث البيانات من Firebase بنجاح');
                     } catch (err) {
                         window.updateSyncStatus('error', 'تعذرت المزامنة', err.message || err.code);
                     }
                 };
-
             } catch (err) {
                 state.cloudReady = false;
                 window.updateSyncStatus('error', 'غير متصل بالسحابة', err.message || err.code);
             }
         }
-
         initFirebaseSync();
     </script>
 </body>
